@@ -1,0 +1,6847 @@
+
+/* =====================================
+   BLOG PAGE NAVBAR
+===================================== */
+
+/* BLOG PAGE WHITE BACKGROUND */
+
+body.blog .dev-navbar,
+body.archive .dev-navbar,
+body.single-post .dev-navbar {
+
+    background-color: #ffffff !important;
+}
+
+/* BLOG PAGE MENU TEXT */
+
+body.blog .dev-navbar .nav-link,
+body.archive .dev-navbar .nav-link,
+body.single-post .dev-navbar .nav-link {
+
+    color: #555555 !important;
+}
+
+/* BLOG PAGE HOVER */
+
+body.blog .dev-navbar .nav-link:hover,
+body.archive .dev-navbar .nav-link:hover,
+body.single-post .dev-navbar .nav-link:hover {
+
+    color: #ff0018 !important;
+}
+
+
+/* =====================================
+   HOME PAGE BLUE BACKGROUND
+===================================== */
+
+body.home .dev-navbar,
+body.front-page .dev-navbar {
+
+    background-color: #0075FF !important;
+}
+
+body.home .dev-navbar .nav-link,
+body.front-page .dev-navbar .nav-link {
+
+    color: #ffffff !important;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.top-bar {
+    width: 100%;
+    background: #0865d5;
+    padding: 8px 0;
+}
+
+/* Main Row */
+
+.top-bar-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* =========================
+   EMAIL SECTION
+========================= */
+
+.email-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+}
+
+/* Email Hover */
+
+.email-link:hover,
+.email-link:hover i,
+.email-link:hover span {
+    color: red !important;
+    background: transparent !important;
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+
+.social-icons-top {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-right: 32px;
+}
+
+.social-icons-top a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 20px;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+/* Social Hover */
+
+.social-icons-top a:hover {
+    color: red !important;
+    background: transparent !important;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 991.98px) {
+
+    .top-bar {
+        padding: 8px 0;
+    }
+
+    .email-link {
+        font-size: 18px;
+        gap: 9px;
+    }
+
+    .social-icons-top {
+        gap: 17px;
+    }
+
+    .social-icons-top a {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 575.98px) {
+
+    .top-bar {
+        padding: 8px 0;
+    }
+
+    .top-bar .container-fluid {
+        padding-left: 12px !important;
+        padding-right: 12px !important;
+    }
+
+    .email-link {
+        font-size: 13px;
+        gap: 6px;
+    }
+
+    .social-icons-top {
+        gap: 10px;
+    }
+
+    .social-icons-top a {
+        font-size: 15px;
+    }
+
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 575.98px) {
+
+    .top-bar {
+        padding: 10px 0;
+    }
+
+    .top-bar .container-fluid {
+        padding-left: 12px !important;
+        padding-right: 12px !important;
+    }
+
+    .email-link {
+        font-size: 13px;
+        gap: 6px;
+        white-space: nowrap;
+    }
+
+    .social-icons-top a {
+        font-size: 16px;
+        margin-left: 9px;
+    }
+
+}
+
+
+/* =========================================
+   1. NAVBAR BASE
+========================================= */
+
+.dev-navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 120px;
+    padding: 12px 0;
+    z-index: 1000;
+
+    background: transparent;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+
+    transition: background 0.4s ease,
+                box-shadow 0.4s ease,
+                min-height 0.4s ease;
+}
+
+
+/* =========================================
+   2. LOGO
+========================================= */
+
+.dev-navbar .logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    margin-right: 20px;
+}
+
+.dev-navbar .logo img {
+    display: block;
+    width: 120px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 29px;
+    filter: brightness(0) invert(1);
+    transition: filter 0.4s ease;
+}
+
+
+/* =========================================
+   3. DESKTOP NAVIGATION
+========================================= */
+
+.dev-navbar .navbar-collapse {
+    justify-content: center;
+}
+
+.dev-navbar .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 22px;
+}
+
+
+.dev-navbar .nav-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    text-align: center;
+    white-space: nowrap;
+
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 12px 0;
+
+    transition: color 0.3s ease;
+}
+
+.dev-navbar .nav-link:hover {
+    color: #ff0018;
+}
+
+
+   
+
+/* =====================================
+   TECHNOLOGIES MEGA MENU
+===================================== */
+
+.dev-navbar .tech-dropdown-item {
+    position: relative;
+}
+
+
+
+/* =====================================
+   TECHNOLOGIES MEGA MENU
+===================================== */
+
+.dev-navbar .tech-mega-menu {
+    position: absolute;
+
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 1020px;
+    max-width: 95vw;
+
+    height: auto;
+    min-height: 382px;
+
+    background: #ffffff;
+
+    padding: 28px 70px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 50px;
+
+    box-sizing: border-box;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: all 0.3s ease;
+
+    z-index: 9999;
+}
+
+
+/* SHOW ON HOVER */
+
+.dev-navbar .tech-dropdown-item:hover .tech-mega-menu,
+.dev-navbar .tech-dropdown-item:focus-within .tech-mega-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* COLUMNS */
+
+.dev-navbar .tech-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+/* HEADINGS */
+
+.dev-navbar .tech-column h3 {
+    color: #343b49;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    line-height: 1.5;
+
+    padding: 5px 12px;
+
+    margin: 0 -12px 10px -12px;
+}
+
+
+/* LINKS */
+
+.dev-navbar .tech-column a {
+    display: block;
+
+    color: #343b49 !important;
+
+    font-size: 17px !important;
+    font-weight: 600 !important;
+
+    line-height: 1.5;
+
+    text-decoration: none;
+
+    padding: 7px 12px;
+
+    margin-left: -12px;
+    margin-right: -12px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* HOVER EFFECT */
+
+.dev-navbar .tech-column h3:hover,
+.dev-navbar .tech-column a:hover {
+    background-color: #007bff !important;
+    color: #ffffff !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+    .dev-navbar .tech-mega-menu {
+        width: 95vw;
+        padding: 28px 45px;
+        gap: 25px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .dev-navbar .tech-mega-menu {
+        width: 95vw;
+        grid-template-columns: 1fr;
+        gap: 25px;
+
+        max-height: 70vh;
+        overflow-y: auto;
+    }
+
+}
+
+
+/* =========================================
+   NAVBAR ON SCROLL
+========================================= */
+
+.dev-navbar.scrolled {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    min-height: 85px;
+
+    background: #ffffff !important;
+
+    border-bottom: none;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+
+    transition: all 0.4s ease;
+}
+
+/* NAVBAR TEXT BLACK */
+
+.dev-navbar.scrolled .nav-link {
+    color: #000000 !important;
+
+    transition: color 0.3s ease;
+}
+
+/* NAVBAR TEXT HOVER RED */
+
+.dev-navbar.scrolled .nav-link:hover {
+    color: #ff0018 !important;
+}
+
+/* LOGO BLUE */
+
+.dev-navbar.scrolled .logo img {
+    filter: brightness(0) saturate(100%)
+            invert(29%) sepia(98%) saturate(2067%)
+            hue-rotate(202deg) brightness(96%) contrast(103%);
+}
+
+/* NAVBAR SMOOTH TRANSITION */
+
+.dev-navbar,
+.dev-navbar .nav-link,
+.dev-navbar .logo img {
+    transition: all 0.4s ease;
+}
+
+
+/* =========================================
+   5. MOBILE TOGGLE BUTTON
+========================================= */
+
+.dev-navbar .navbar-toggler {
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    padding: 7px 9px;
+
+    box-shadow: none !important;
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+.dev-navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+    transition: filter 0.3s ease;
+}
+
+/* Toggle after scrolling */
+
+.dev-navbar.scrolled .navbar-toggler {
+    background: #ffffff;
+    border-color: #0877ed;
+}
+
+.dev-navbar.scrolled .navbar-toggler-icon {
+    filter: brightness(0) saturate(100%)
+            invert(29%) sepia(98%) saturate(2067%)
+            hue-rotate(202deg) brightness(96%) contrast(103%);
+}
+
+
+/* =========================================
+   GLOBAL RESPONSIVE FIX
+========================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip !important;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: clip !important;
+}
+
+/* =========================================
+   MOBILE NAVBAR
+========================================= */
+
+@media (max-width: 991px) {
+
+    .dev-navbar {
+        position: relative;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 27px 0 0;
+        background: #ffffff;
+        z-index: 9999;
+        overflow: visible;
+    }
+
+    /* SOCIAL BAR */
+
+    .mobile-social-bar {
+        position: absolute;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 12px;
+
+        width: 100%;
+        height: 27px;
+        padding: 0 15px;
+
+        background: #0877ed;
+    }
+
+    .mobile-social-bar a {
+        color: #ffffff;
+        font-size: 12px;
+        text-decoration: none;
+    }
+
+    /* CONTAINER */
+
+    .dev-navbar > .container-fluid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        padding: 8px 15px !important;
+        margin: 0 !important;
+    }
+
+    /* LOGO */
+
+    .dev-navbar .logo {
+        display: flex;
+        align-items: center;
+        flex: 0 1 auto;
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .dev-navbar .logo img {
+        display: block;
+        width: 90px;
+        max-width: 100%;
+        height: auto;
+        margin: 0;
+
+        filter: brightness(0) saturate(100%)
+        invert(29%) sepia(98%) saturate(2067%)
+        hue-rotate(202deg) brightness(96%) contrast(103%);
+    }
+
+    /* TOGGLE BUTTON */
+
+    .dev-navbar .navbar-toggler {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        flex-shrink: 0;
+
+        width: 40px;
+        height: 38px;
+
+        padding: 0;
+        margin: 0;
+
+        background: #ffffff;
+        border: none;
+        box-shadow: none !important;
+    }
+
+    /* HAMBURGER */
+
+    .dev-toggle-icon {
+        position: relative;
+        display: block;
+
+        width: 22px;
+        height: 2px;
+
+        background: #333333;
+        transition: 0.3s ease;
+    }
+
+    .dev-toggle-icon::before,
+    .dev-toggle-icon::after {
+        content: "";
+        position: absolute;
+        left: 0;
+
+        width: 22px;
+        height: 2px;
+
+        background: #333333;
+        transition: 0.3s ease;
+    }
+
+    .dev-toggle-icon::before {
+        top: -7px;
+    }
+
+    .dev-toggle-icon::after {
+        top: 7px;
+    }
+
+    /* CROSS ICON */
+
+    .dev-navbar .navbar-toggler[aria-expanded="true"]
+    .dev-toggle-icon {
+        background: transparent;
+    }
+
+    .dev-navbar .navbar-toggler[aria-expanded="true"]
+    .dev-toggle-icon::before {
+        top: 0;
+        transform: rotate(45deg);
+    }
+
+    .dev-navbar .navbar-toggler[aria-expanded="true"]
+    .dev-toggle-icon::after {
+        top: 0;
+        transform: rotate(-45deg);
+    }
+
+    /* COLLAPSE MENU */
+
+    .dev-navbar .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        padding: 0;
+        margin: 0;
+
+        background: #f2f2f2;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+
+        max-height: 75vh;
+        overflow-x: hidden;
+        overflow-y: auto;
+
+        z-index: 9999;
+    }
+
+    /* NAV LIST */
+
+    .dev-navbar .navbar-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        padding: 0;
+        margin: 0;
+        gap: 0;
+    }
+
+    .dev-navbar .nav-item {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* NAV LINKS */
+
+    .dev-navbar .nav-link {
+        display: block;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        padding: 12px 16px !important;
+        margin: 0 !important;
+
+        color: #111111 !important;
+        background: #f2f2f2;
+
+        font-size: 14px;
+        font-weight: 600;
+
+        text-align: left;
+        white-space: normal;
+
+        border-bottom: 1px solid #e5e5e5;
+    }
+
+
+
+    /* TECHNOLOGIES DROPDOWN */
+
+    .dev-navbar .tech-dropdown-item {
+        position: relative;
+        width: 100%;
+    }
+
+    .dev-navbar .tech-mega-menu {
+        position: static !important;
+        transform: none !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        padding: 14px !important;
+        margin: 0 !important;
+
+        display: none;
+
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 16px !important;
+
+        background: #ffffff;
+
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+
+        opacity: 1;
+        visibility: visible;
+
+        overflow: hidden;
+    }
+
+    /* OPEN ON CLICK */
+
+    .dev-navbar .tech-mega-menu.show {
+        display: grid !important;
+    }
+
+    /* COLUMNS */
+
+    .dev-navbar .tech-column {
+        display: flex;
+        flex-direction: column;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        gap: 5px;
+    }
+
+    /* HEADINGS */
+
+    .dev-navbar .tech-column h3 {
+        font-size: 14px !important;
+        font-weight: 700;
+        line-height: 1.5;
+
+        padding: 8px 10px;
+        margin: 0;
+
+        overflow-wrap: anywhere;
+    }
+
+    /* LINKS */
+
+    .dev-navbar .tech-column a {
+        display: block;
+
+        width: 100%;
+        max-width: 100%;
+
+        padding: 9px 10px !important;
+        margin: 0 !important;
+
+        color: #343b49 !important;
+
+        font-size: 13px !important;
+        font-weight: 600 !important;
+
+        line-height: 1.5;
+
+        text-decoration: none;
+        overflow-wrap: anywhere;
+    }
+
+    .dev-navbar .tech-column a:hover,
+    .dev-navbar .tech-column h3:hover {
+        background: #0877ed !important;
+        color: #ffffff !important;
+    }
+
+    /* SCROLLED NAVBAR */
+
+    .dev-navbar.scrolled {
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+
+        background: #ffffff;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 575px) {
+
+    .dev-navbar > .container-fluid {
+        padding: 8px 12px !important;
+    }
+
+    .dev-navbar .logo img {
+        width: 85px;
+    }
+
+    .dev-navbar .navbar-toggler {
+        width: 36px;
+        height: 36px;
+    }
+
+    .dev-navbar .nav-link {
+        padding: 11px 14px !important;
+        font-size: 13px;
+    }
+
+    .dev-navbar .tech-mega-menu {
+        padding: 12px !important;
+    }
+
+}
+
+
+/* =========================================
+   1. MAIN CAROUSEL
+========================================= */
+
+#myCarousel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+#myCarousel .carousel-item {
+    position: relative;
+    overflow: hidden;
+    height: auto;
+}
+
+
+/* =========================================
+   2. SLIDE BACKGROUND
+========================================= */
+
+#myCarousel .carousel-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+
+#myCarousel .carousel-item.active .carousel-bg {
+    animation: backgroundZoom 6s ease-out forwards;
+}
+
+@keyframes backgroundZoom {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.08);
+    }
+}
+
+
+/* =========================================
+   3. SLIDE IMAGE
+========================================= */
+
+#myCarousel .carousel-item > img {
+    width: 100%;
+    height: auto;
+    display: block;
+    position: relative;
+    z-index: 0;
+}
+
+#myCarousel .carousel-item.active > img {
+    animation: slideImageZoom 6s ease-out forwards;
+}
+
+@keyframes slideImageZoom {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.08);
+    }
+}
+
+
+/* =========================================
+   4. BOTTOM WHITE WAVE
+========================================= */
+
+#myCarousel .carousel-item::after {
+    content: "";
+    position: absolute;
+    z-index: 3;
+
+    left: -5%;
+    bottom: -1px;
+
+    width: 110%;
+    height: 135px;
+
+    background: #ffffff;
+
+    clip-path: polygon(
+        0 30%,
+        12% 15%,
+        28% 55%,
+        38% 88%,
+        50% 100%,
+        62% 88%,
+        75% 42%,
+        88% 5%,
+        100% 28%,
+        100% 100%,
+        0 100%
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   5. SLIDE TEXT CONTAINER
+========================================= */
+
+#myCarousel .slide-text {
+    position: absolute;
+    z-index: 10;
+
+    top: 45%;
+    left: 8%;
+
+    transform: translateY(-50%);
+
+    width: 75%;
+    padding: 10px;
+
+    color: #ffffff;
+    text-align: left;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+/* =========================================
+   6. PARAGRAPH
+========================================= */
+
+#myCarousel .slide-text p {
+    color: #ffffff !important;
+
+    font-size: 32px;
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+
+    background: transparent !important;
+
+    opacity: 0;
+}
+
+#myCarousel .carousel-item.active .slide-text p {
+    animation: paragraphReveal 0.9s ease 0.3s forwards;
+}
+
+@keyframes paragraphReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   7. HEADING
+========================================= */
+
+#myCarousel .slide-text h2 {
+    color: #ffffff !important;
+
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    margin-bottom: 25px;
+
+    background: transparent !important;
+
+    opacity: 0;
+}
+
+#myCarousel .carousel-item.active .slide-text h2 {
+    animation: headingReveal 1s ease 1.1s forwards;
+}
+
+@keyframes headingReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   8. SLIDE BUTTON
+========================================= */
+
+#myCarousel .link1-btn {
+    display: inline-block;
+
+    background: #ff0018;
+    color: #ffffff;
+
+    font-size: 21px;
+    font-weight: bold;
+
+    padding: 13px 39px;
+
+    border-radius: 15px;
+    text-decoration: none;
+
+    opacity: 0;
+
+    transition: background-color 0.3s ease;
+}
+
+#myCarousel .carousel-item.active .link1-btn {
+    animation: buttonReveal 0.8s ease 1.8s forwards;
+}
+
+@keyframes buttonReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#myCarousel .link1-btn:hover {
+    background: #cc0014;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   IPAD MINI - COMPLETE CAROUSEL
+   768px TO 991px
+========================================= */
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+
+    /* =====================================
+       1. MAIN SLIDE
+    ===================================== */
+
+    #myCarousel {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    #myCarousel .carousel-item {
+        position: relative !important;
+        width: 100% !important;
+        height: 430px !important;
+        min-height: 430px !important;
+        overflow: hidden !important;
+        isolation: isolate;
+        background: transparent !important;
+    }
+
+
+    /* =====================================
+       2. SLIDE BACKGROUND
+    ===================================== */
+
+    #myCarousel .carousel-bg {
+        position: absolute !important;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0 !important;
+
+        background-size: cover !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    #myCarousel .carousel-item > img {
+        position: absolute !important;
+        inset: 0;
+
+        width: 100% !important;
+        height: 100% !important;
+
+        object-fit: cover !important;
+        z-index: 0 !important;
+    }
+
+
+    /* =====================================
+       3. BOTTOM ROUNDED WHITE WAVE
+    ===================================== */
+
+    #myCarousel .carousel-item::after {
+        content: "";
+
+        position: absolute !important;
+
+        left: -20% !important;
+        bottom: -75px !important;
+
+        width: 140% !important;
+        height: 140px !important;
+
+        background: #ffffff !important;
+
+        border-radius: 50% !important;
+
+        clip-path: none !important;
+
+        z-index: 3 !important;
+
+        pointer-events: none;
+    }
+
+
+    /* =====================================
+       4. TEXT CONTAINER
+       LEFT SIDE - INSIDE SLIDE
+    ===================================== */
+
+    #myCarousel .slide-text {
+        position: absolute !important;
+
+        top: 35% !important;
+        left: 6% !important;
+
+        width: 78% !important;
+
+        padding: 5px !important;
+        margin: 0 !important;
+
+        transform: translateY(-50%) !important;
+
+        display: block !important;
+
+        text-align: left !important;
+
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+
+        z-index: 10 !important;
+
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+
+    /* =====================================
+       5. HEADING
+    ===================================== */
+
+    #myCarousel .slide-text h2 {
+        display: block !important;
+
+        color: #ffffff !important;
+
+        font-size: 30px !important;
+        font-weight: 700 !important;
+
+        line-height: 1.3 !important;
+
+        text-align: left !important;
+
+        margin: 0 0 12px 0 !important;
+
+        opacity: 1 !important;
+        visibility: visible !important;
+
+        transform: none !important;
+        animation: none !important;
+    }
+
+
+    /* =====================================
+       6. PARAGRAPH
+    ===================================== */
+
+    #myCarousel .slide-text p {
+        display: block !important;
+
+        color: #ffffff !important;
+
+        font-size: 18px !important;
+
+        line-height: 1.5 !important;
+
+        text-align: left !important;
+
+        margin: 0 0 15px 0 !important;
+
+        opacity: 1 !important;
+        visibility: visible !important;
+
+        transform: none !important;
+        animation: none !important;
+    }
+
+
+    /* =====================================
+       7. BUTTON
+       LEFT SIDE - BELOW TEXT
+    ===================================== */
+
+    #myCarousel .slide-text .link1-btn {
+        display: inline-block !important;
+
+        position: relative !important;
+
+        float: none !important;
+
+        margin: 0 !important;
+
+        padding: 10px 25px !important;
+
+        background: #ff0018 !important;
+        color: #ffffff !important;
+
+        font-size: 16px !important;
+        font-weight: 700 !important;
+
+        border-radius: 10px !important;
+
+        text-align: center !important;
+        text-decoration: none !important;
+
+        opacity: 1 !important;
+        visibility: visible !important;
+
+        transform: none !important;
+        animation: none !important;
+    }
+
+
+    /* =====================================
+       8. BUTTON HOVER
+    ===================================== */
+
+    #myCarousel .slide-text .link1-btn:hover {
+        background: #cc0014 !important;
+        color: #ffffff !important;
+    }
+
+}
+
+
+/* =========================================
+   10. SMALL MOBILE
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    #myCarousel .slide-text {
+        left: 4%;
+        width: 92%;
+        text-align: left;
+    }
+
+    #myCarousel .slide-text h2 {
+        font-size: 23px;
+        text-align: left;
+    }
+
+    #myCarousel .slide-text p {
+        font-size: 13px;
+        line-height: 1.4;
+        text-align: left;
+    }
+
+    #myCarousel .link1-btn {
+        font-size: 13px;
+        padding: 8px 18px;
+    }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+   576px TO 767px
+========================================= */
+
+@media (min-width: 576px) and (max-width: 767px) {
+
+    #myCarousel .link1-btn {
+        font-size: 16px;
+        padding: 10px 25px;
+        border-radius: 10px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   MAX WIDTH 575px
+========================================= */
+
+@media (max-width: 575px) {
+
+    #myCarousel .link1-btn {
+        font-size: 14px;
+        padding: 9px 20px;
+        border-radius: 9px;
+    }
+
+}
+
+
+/* =========================================
+   EXTRA SMALL MOBILE
+   MAX WIDTH 375px
+========================================= */
+
+@media (max-width: 375px) {
+
+    #myCarousel .link1-btn {
+        font-size: 13px;
+        padding: 8px 16px;
+        border-radius: 8px;
+    }
+
+}
+
+
+/* =========================================
+   9. DIFFERENT SLIDE REVEAL EFFECTS
+========================================= */
+
+/* Slide 1 */
+
+#myCarousel .slide-one.active > img {
+    animation: revealZoom 1.2s ease-out, slideImageZoom 6s ease-out 1.2s forwards;
+}
+
+/* Slide 2 */
+
+#myCarousel .slide-two.active > img {
+    animation: revealUp 1.2s ease-out, slideImageZoom 6s ease-out 1.2s forwards;
+}
+
+/* Slide 3 */
+
+#myCarousel .slide-three.active > img {
+    animation: revealRight 1.2s ease-out, slideImageZoom 6s ease-out 1.2s forwards;
+}
+
+/* Slide 4 */
+
+#myCarousel .slide-four.active > img {
+    animation: revealZoom 1.2s ease-out, slideImageZoom 6s ease-out 1.2s forwards;
+}
+
+/* Slide 5 */
+
+#myCarousel .slide-five.active > img {
+    animation: revealUp 1.2s ease-out, slideImageZoom 6s ease-out 1.2s forwards;
+}
+
+/* Slide 6 */
+
+#myCarousel .slide-six.active > img {
+    animation: revealRight 1.2s ease-out, slideImageZoom 6s ease-out 1.2s forwards;
+}
+
+/* Slide 7 */
+
+#myCarousel .slide-seven.active > img {
+    animation: revealZoom 1.2s ease-out, slideImageZoom 6s ease-out 1.2s forwards;
+}
+
+/* Slide 8 */
+
+#myCarousel .slide-eight.active > img {
+    animation: revealUp 1.2s ease-out, slideImageZoom 6s ease-out 1.2s forwards;
+}
+
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        clip-path: inset(100% 0 0 0);
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+@keyframes revealZoom {
+    from {
+        opacity: 0;
+        clip-path: inset(0 0 100% 0);
+        transform: scale(1.12);
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(0 0 0 0);
+        transform: scale(1);
+    }
+}
+
+@keyframes revealRight {
+    from {
+        opacity: 0;
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+
+/* =========================================
+   LARGE TABLET
+   992px - 1199px
+========================================= */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    #myCarousel .carousel-item img {
+        height: 480px;
+    }
+
+    #myCarousel .slide-text {
+        width: 48%;
+        left: 7%;
+        margin: 31px 21px;
+    }
+
+    #myCarousel .slide-text h2 {
+        font-size: 30px;
+    }
+
+    #myCarousel .slide-text p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================
+   TABLET
+   768px - 991px
+========================================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    #myCarousel .carousel-item img {
+        height: 350px;
+    }
+
+    /* Text below slide image */
+
+    #myCarousel .slide-text {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+
+        width: 100%;
+        max-width: 100%;
+
+        padding: 25px 30px;
+        background: #fffaf5;
+        color: #222222;
+
+        text-align: center;
+    }
+
+    #myCarousel .slide-text h2 {
+        font-size: 27px;
+        margin-bottom: 12px;
+    }
+
+    #myCarousel .slide-text p {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    #myCarousel .slide-btn {
+        font-size: 13px;
+        padding: 9px 20px;
+    }
+
+}
+
+/* =========================================
+   MOBILE SLIDER - RESPONSIVE BLUE WAVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    #myCarousel {
+        width: 100%;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden;
+    }
+
+    #myCarousel .carousel-inner {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    /* SLIDE */
+    #myCarousel .carousel-item {
+        position: relative;
+        height: 230px;
+        min-height: 230px;
+        overflow: hidden;
+        background: #0874f9;
+    }
+
+    /* SLIDE BACKGROUND IMAGE */
+    #myCarousel .carousel-item > img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+    }
+
+    /* BOTTOM WHITE WAVE */
+    #myCarousel .carousel-item::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -1px;
+        width: 100%;
+        height: 25px;
+
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40' preserveAspectRatio='none'%3E%3Cpath d='M0 12 C65 0 115 5 180 17 C245 29 315 27 400 8 L400 40 L0 40 Z' fill='%23ffffff'/%3E%3C/svg%3E");
+
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+
+        z-index: 3;
+        pointer-events: none;
+    }
+
+    /* SLIDE TEXT */
+    #myCarousel .slide-text {
+        display: block !important;
+        position: absolute;
+        top: 43%;
+        left: 6%;
+        transform: translateY(-50%);
+
+        width: 75%;
+        padding: 5px;
+
+        z-index: 4;
+        color: #ffffff;
+        text-align: left;
+    }
+
+    /* HEADING */
+    #myCarousel .slide-text h2 {
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1.3;
+        margin-bottom: 5px;
+        color: #ffffff;
+    }
+
+    /* PARAGRAPH */
+    #myCarousel .slide-text p {
+        font-size: 10px;
+        line-height: 1.4;
+        margin-bottom: 7px;
+        color: #ffffff;
+    }
+
+    /* READ MORE BUTTON */
+    #myCarousel .slide-btn {
+        display: inline-block !important;
+        position: relative;
+        z-index: 5;
+
+        font-size: 9px;
+        font-weight: 700;
+        padding: 5px 10px;
+
+        background: #ff0018;
+        color: #ffffff;
+        border: none;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    /* LOGO - IF SEPARATE IMAGE */
+    #myCarousel .slide-logo {
+        display: block;
+        width: 65px;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* SLIDER ARROWS */
+    #myCarousel .carousel-control-prev,
+    #myCarousel .carousel-control-next {
+        width: 6%;
+        z-index: 6;
+    }
+}
+
+
+/* =========================================
+   EXTRA SMALL MOBILE
+   0 - 400px
+========================================= */
+
+@media (max-width: 400px) {
+
+    #myCarousel .carousel-item {
+        height: 210px;
+        min-height: 210px;
+    }
+
+    #myCarousel .carousel-item::after {
+        height: 22px;
+    }
+
+    #myCarousel .slide-text {
+        top: 43%;
+        left: 5%;
+        width: 78%;
+    }
+
+    #myCarousel .slide-text h2 {
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+
+    #myCarousel .slide-text p {
+        font-size: 9px;
+        line-height: 1.4;
+        margin-bottom: 6px;
+    }
+
+    #myCarousel .slide-btn {
+        font-size: 8px;
+        padding: 4px 8px;
+    }
+
+    #myCarousel .slide-logo {
+        width: 55px;
+    }
+}
+
+
+ /* =========================
+   OUR SERVICES - DESKTOP
+========================= */
+
+.Our-Service {
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.Our-Service h1 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 40px 0 20px;
+    text-align: center;
+}
+
+.Our-Service p {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================
+   TABLET - 768px to 1199px
+========================= */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .Our-Service {
+        padding: 35px 25px;
+    }
+
+    .Our-Service h1 {
+        font-size: 42px;
+        margin: 30px 0 18px;
+    }
+
+    .Our-Service p {
+        font-size: 27px;
+        line-height: 1.6;
+        max-width: 750px;
+    }
+}
+
+/* =========================
+   MOBILE - Below 768px
+========================= */
+
+@media (max-width: 767px) {
+
+    .Our-Service {
+        padding: 25px 15px;
+    }
+
+    .Our-Service h1 {
+        font-size: 32px;
+        line-height: 1.3;
+        margin: 20px 0 15px;
+    }
+
+    .Our-Service p {
+        font-size: 16px;
+        line-height: 1.7;
+        max-width: 100%;
+    }
+}
+
+/* =========================
+   SMALL MOBILE - Below 400px
+========================= */
+
+@media (max-width: 400px) {
+
+    .Our-Service {
+        padding: 20px 12px;
+    }
+
+    .Our-Service h1 {
+        font-size: 27px;
+        margin: 15px 0;
+    }
+
+    .Our-Service p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+
+ /* =========================
+   CARD Search-Engine - BROWN ANIMATION
+========================= */
+
+ .card {
+     height: 100%;
+     margin: 0 auto;
+     padding: 0;
+     border-radius: 12px;
+     overflow: hidden;
+     background-color: rgb(255 250 250);
+     transition: background-color 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     background-color: #ffffff;
+     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Card Body */
+ .card .card-body {
+     padding: -9px 2px;
+    /* margin: 40px 50px; */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ /* Card Images */
+ .card .card-body img {
+     display: block;
+     width: 100%;
+     max-width: 160px;
+     height: auto;
+     object-fit: contain;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Heading */
+ .card .card-title {
+     width: 100%;
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     text-align: center;
+     overflow-wrap: break-word;
+     transition: color 0.3s ease;
+ }
+
+ .card:hover .card-title {
+     color: skyblue;
+     font-size: 25px;
+     font-weight: bolder;
+ }
+
+ /* Card Paragraph */
+ .card .card-text {
+     width: 100%;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 1.7;
+     text-align: center;
+     overflow-wrap: break-word;
+ }
+
+ /* Read More Button */
+ .card .link1-btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     margin: auto 0px 0px;
+     padding: 12px 22px;
+     background-color: rgb(255, 0, 24);
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: bold;
+     text-decoration: none;
+     border-radius: 7px;
+     transition: background-color 0.3s;
+ }
+
+ .card .link1-btn:hover {
+     background-color: #cc0014;
+     color: #ffffff;
+ }
+
+ /* Arrow Animation */
+ .card .arrow-icon {
+     display: inline-block;
+     font-size: 22px;
+     line-height: 1;
+     transition: transform 0.3s ease;
+ }
+
+ .card .link1-btn:hover .arrow-icon {
+     transform: translateX(4px);
+ }
+
+ /* Main Card */
+ .Search-card {
+     position: relative;
+     overflow: hidden;
+     background-color: #ffffff;
+     background-image: none;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     border-radius: 15px;
+     transition: background 0.4s ease;
+     box-shadow: #222;
+     transition: UpperCase;
+     font-size: 30px;
+     display: inline-block;
+     transition: transform 0.4s ease;
+
+ }
+
+ /* smooth hover */
+ .Search-card:hover {
+     transform: translateX(10px)
+ }
+
+ /* Card Content */
+ .Search-card .card-body {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     padding: 30px 20px;
+ }
+
+ /* Logo Container */
+ .Search-card .card-pics {
+     position: relative;
+     width: 115px;
+     height: 115px;
+     margin: 0 auto 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     isolation: isolate;
+ }
+
+ /* Orange Rotating Background Shape */
+ .Search-card .card-pics::before {
+     content: "";
+     position: absolute;
+     z-index: -1;
+     inset: 0;
+
+
+     background: linear-gradient(135deg,
+             #ff8a45 0%,
+             #ff4b45 30%,
+             #ff174f 65%,
+             #ff0050 100%);
+
+
+     border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+
+     transform: rotate(0deg);
+     transition: transform 0.6s ease;
+ }
+
+ /* Logo Image */
+ .Search-card .card-logo {
+     position: relative;
+     z-index: 1;
+     width: 91px;
+     height: 80px;
+     object-fit: contain;
+     transition: transform 0.4s ease;
+ }
+
+ /* Rotate Orange Shape on Hover */
+ .Search-card:hover .card-pics::before {
+     transform: rotate(45deg);
+ }
+
+
+ /* Title */
+ .Search-card .card-title {
+     color: #222222;
+     transition: color 0.3s ease;
+
+ }
+
+ /* Description */
+ .Search-card .card-text {
+     color: #666666;
+     /* transition: color 0.3s ease; */
+     transition: all 0.3s ease-out;
+ }
+
+ /* Card Background Image on Hover */
+ .Search-card:hover {
+     /* background-image: url("Dev-ring%20pics/card5a.png"); */
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+ }
+
+ /* White Text on Hover */
+ /* .ppc-card:hover .card-title,
+.ppc-card:hover .card-text, */
+ .Search-card:hover .link1-btn {
+     color: #ffffff;
+ }
+
+ /* Read More Link */
+ .Search-card .link1-btn {
+     transition: color 0.3s ease;
+
+
+ }
+
+
+ /* =========================
+   CARD Deevlopment - BROWN ANIMATION
+========================= */
+
+ .card {
+     height: 100%;
+     margin: 0 auto;
+     padding: 0;
+     border-radius: 12px;
+     overflow: hidden;
+     background-color: rgb(255 250 250);
+     transition: background-color 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     background-color: #ffffff;
+     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Card Body */
+ .card .card-body {
+     /* padding: 55px 84px; */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ /* Card Images */
+ .card .card-body img {
+     display: block;
+     width: 80%;
+     max-width: 160px;
+     height: auto;
+     object-fit: contain;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Heading */
+ .card .card-title {
+     width: 100%;
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     text-align: center;
+     overflow-wrap: break-word;
+     transition: color 0.3s ease;
+ }
+
+ .card:hover .card-title {
+     color: skyblue;
+     font-size: 25px;
+     font-weight: bolder;
+ }
+
+ /* Card Paragraph */
+ .card .card-text {
+     width: 100%;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 1.7;
+     text-align: center;
+     overflow-wrap: break-word;
+ }
+
+ /* Read More Button */
+ .card .link1-btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     margin: auto 0px 0px;
+     padding: 12px 22px;
+     background-color: rgb(255, 0, 24);
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: bold;
+     text-decoration: none;
+     border-radius: 7px;
+     transition: background-color 0.3s;
+ }
+
+ .card .link1-btn:hover {
+     background-color: #cc0014;
+     color: #ffffff;
+ }
+
+ /* Arrow Animation */
+ .card .arrow-icon {
+     display: inline-block;
+     font-size: 22px;
+     line-height: 1;
+     transition: transform 0.3s ease;
+ }
+
+ .card .link1-btn:hover .arrow-icon {
+     transform: translateX(4px);
+ }
+
+ /* Main Card */
+ .Develop-card {
+     position: relative;
+     overflow: hidden;
+     background-color: #ffffff;
+     background-image: none;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     border-radius: 15px;
+     transition: background 0.4s ease;
+     box-shadow: #222;
+     transition: UpperCase;
+     font-size: 30px;
+     display: inline-block;
+     transition: transform 0.4s ease;
+     padding: 55px 84px;
+
+ }
+
+ /* smooth hover */
+ .Develop-card:hover {
+     transform: translateX(10px)
+ }
+
+ /* Card Content */
+ .Develop-card .card-body {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     
+ }
+
+ /* Logo Container */
+ .Develop-card .card-pics {
+     position: relative;
+     width: 115px;
+     height: 115px;
+     margin: 0 auto 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     isolation: isolate;
+ }
+
+ /* Orange Rotating Background Shape */
+ .Develop-card .card-pics::before {
+     content: "";
+     position: absolute;
+     z-index: -1;
+     inset: 0;
+
+     background: linear-gradient(135deg,
+             #66E5FF 0%,
+             #20BFFF 45%,
+             #0099F5 100%);
+
+     border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+
+     transform: rotate(0deg);
+     transition: transform 0.6s ease;
+ }
+
+ /* Logo Image */
+ .Develop-card .card-logo {
+     position: relative;
+     z-index: 1;
+     width: 106px;
+     height: 80px;
+     object-fit: contain;
+     transition: transform 0.4s ease;
+ }
+
+ /* Rotate Orange Shape on Hover */
+ .Develop-card:hover .card-pics::before {
+     transform: rotate(45deg);
+ }
+
+
+ /* Title */
+ .Develop-card .card-title {
+     color: #222222;
+     transition: color 0.3s ease;
+
+ }
+
+ /* Description */
+
+ .Develop-card .card-text {
+     color: #666666;
+     /* transition: color 0.3s ease; */
+     transition: all 0.3s ease-out;
+ }
+
+ /* Card Background Image on Hover */
+
+ .Develop-card:hover {
+     /* background-image: url("Dev-ring%20pics/card5a.png"); */
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+ }
+
+ /* White Text on Hover */
+ /* .ppc-card:hover .card-title,
+.ppc-card:hover .card-text, */
+
+ .Develop-card:hover .link1-btn {
+     color: #ffffff;
+ }
+
+ /* Read More Link */
+ .Develop-card .link1-btn {
+     transition: color 0.3s ease;
+
+
+ }
+
+
+
+ /* =========================
+   CARD E-commerce - BROWN ANIMATION
+========================= */
+
+ .card {
+     height: 100%;
+     margin: 0 auto;
+     padding: 0;
+     border-radius: 12px;
+     overflow: hidden;
+     background-color: rgb(255 250 250);
+     transition: background-color 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     background-color: #ffffff;
+     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Card Body */
+ .card .card-body {
+     /* padding: 35px 25px; */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ /* Card Images */
+ .card .card-body img {
+     display: block;
+     width: 80%;
+     max-width: 160px;
+     height: auto;
+     object-fit: contain;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Heading */
+ .card .card-title {
+     width: 100%;
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     text-align: center;
+     overflow-wrap: break-word;
+     transition: color 0.3s ease;
+ }
+
+ .card:hover .card-title {
+     color: skyblue;
+     font-size: 25px;
+     font-weight: bolder;
+ }
+
+ /* Card Paragraph */
+ .card .card-text {
+     width: 100%;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 1.7;
+     text-align: center;
+     overflow-wrap: break-word;
+ }
+
+ /* Read More Button */
+ .card .link1-btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     margin: auto 0px 0px;
+     padding: 12px 22px;
+     background-color: rgb(255, 0, 24);
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: bold;
+     text-decoration: none;
+     border-radius: 7px;
+     transition: background-color 0.3s;
+ }
+
+ .card .link1-btn:hover {
+     background-color: #cc0014;
+     color: #ffffff;
+ }
+
+ /* Arrow Animation */
+ .card .arrow-icon {
+     display: inline-block;
+     font-size: 22px;
+     line-height: 1;
+     transition: transform 0.3s ease;
+ }
+
+ .card .link1-btn:hover .arrow-icon {
+     transform: translateX(4px);
+ }
+
+ /* Main Card */
+ .commerce-card {
+     position: relative;
+     overflow: hidden;
+     background-color: #ffffff;
+     background-image: none;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     border-radius: 15px;
+     transition: background 0.4s ease;
+     box-shadow: #222;
+     transition: UpperCase;
+     font-size: 30px;
+     display: inline-block;
+     transition: transform 0.4s ease;
+
+ }
+
+ /* smooth hover */
+ .commerce-card:hover {
+     transform: translateX(10px)
+ }
+
+ /* Card Content */
+ .commerce-card .card-body {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     padding: 30px 20px;
+ }
+
+ /* Logo Container */
+ .commerce-card .card-pics {
+     position: relative;
+     width: 115px;
+     height: 115px;
+     margin: 0 auto 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     isolation: isolate;
+ }
+
+ /* Orange Rotating Background Shape */
+ .commerce-card .card-pics::before {
+     content: "";
+     position: absolute;
+     z-index: -1;
+     inset: 0;
+
+
+     background: linear-gradient(135deg,
+             #A6F52A 0%,
+             #54E51D 40%,
+             #16CF42 70%,
+             #00B94B 100%);
+
+     border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+
+     transform: rotate(0deg);
+     transition: transform 0.6s ease;
+ }
+
+ /* Logo Image */
+ .commerce-card .card-logo {
+     position: relative;
+     z-index: 1;
+     width: 106px;
+     height: 80px;
+     object-fit: contain;
+     transition: transform 0.4s ease;
+ }
+
+ /* Rotate Orange Shape on Hover */
+ .commerce-card:hover .card-pics::before {
+     transform: rotate(45deg);
+ }
+
+
+ /* Title */
+ .commerce-card .card-title {
+     color: #222222;
+     transition: color 0.3s ease;
+
+ }
+
+ /* Description */
+
+ .commercecard .card-text {
+     color: #666666;
+     /* transition: color 0.3s ease; */
+     transition: all 0.3s ease-out;
+ }
+
+ /* Card Background Image on Hover */
+
+ .commerce-card:hover {
+     /* background-image: url("Dev-ring%20pics/card5a.png"); */
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+ }
+
+ /* White Text on Hover */
+ /* .ppc-card:hover .card-title,
+.ppc-card:hover .card-text, */
+
+ .commerce-card:hover .link1-btn {
+     color: #ffffff;
+ }
+
+ /* Read More Link */
+ .commerce-card .link1-btn {
+     transition: color 0.3s ease;
+
+
+ }
+
+
+
+ /* =========================
+   CARD Mobile - BROWN ANIMATION
+========================= */
+
+ .card {
+     height: 100%;
+     margin: 0 auto;
+     padding: 0;
+     border-radius: 12px;
+     overflow: hidden;
+     background-color: rgb(255 250 250);
+     transition: background-color 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     background-color: #ffffff;
+     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Card Body */
+ .card .card-body {
+     /* padding: 35px 25px; */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ /* Card Images */
+ .card .card-body img {
+     display: block;
+     width: 80%;
+     max-width: 160px;
+     height: auto;
+     object-fit: contain;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Heading */
+ .card .card-title {
+     width: 100%;
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     text-align: center;
+     overflow-wrap: break-word;
+     transition: color 0.3s ease;
+ }
+
+ .card:hover .card-title {
+     color: skyblue;
+     font-size: 25px;
+     font-weight: bolder;
+ }
+
+ /* Card Paragraph */
+ .card .card-text {
+     width: 100%;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 1.7;
+     text-align: center;
+     overflow-wrap: break-word;
+ }
+
+ /* Read More Button */
+ .card .link1-btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     margin: auto 0px 0px;
+     padding: 12px 22px;
+     background-color: rgb(255, 0, 24);
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: bold;
+     text-decoration: none;
+     border-radius: 7px;
+     transition: background-color 0.3s;
+ }
+
+ .card .link1-btn:hover {
+     background-color: #cc0014;
+     color: #ffffff;
+ }
+
+ /* Arrow Animation */
+ .card .arrow-icon {
+     display: inline-block;
+     font-size: 22px;
+     line-height: 1;
+     transition: transform 0.3s ease;
+ }
+
+ .card .link1-btn:hover .arrow-icon {
+     transform: translateX(4px);
+ }
+
+ /* Main Card */
+ .Mobile-card {
+     position: relative;
+     overflow: hidden;
+     background-color: #ffffff;
+     background-image: none;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     border-radius: 15px;
+     transition: background 0.4s ease;
+     box-shadow: #222;
+     transition: UpperCase;
+     font-size: 30px;
+     display: inline-block;
+     transition: transform 0.4s ease;
+
+ }
+
+ /* smooth hover */
+ .Mobile-card:hover {
+     transform: translateX(10px)
+ }
+
+ /* Card Content */
+ .Mobile-card .card-body {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     padding: 30px 20px;
+ }
+
+ /* Logo Container */
+ .Mobile-card .card-pics {
+     position: relative;
+     width: 115px;
+     height: 115px;
+     margin: 0 auto 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     isolation: isolate;
+ }
+
+ /* Orange Rotating Background Shape */
+ .Mobile-card .card-pics::before {
+     content: "";
+     position: absolute;
+     z-index: -1;
+     inset: 0;
+
+     background: linear-gradient(135deg,
+             #D99BE0 0%,
+             #BE75C9 45%,
+             #A030B3 100%);
+
+     border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+
+     transform: rotate(0deg);
+     transition: transform 0.6s ease;
+ }
+
+ /* Logo Image */
+ .Mobile-card .card-logo {
+     position: relative;
+     z-index: 1;
+     width: 106px;
+     height: 80px;
+     object-fit: contain;
+     transition: transform 0.4s ease;
+ }
+
+ /* Rotate Orange Shape on Hover */
+ .Mobile-card:hover .card-pics::before {
+     transform: rotate(45deg);
+ }
+
+
+ /* Title */
+ .Mobile-card .card-title {
+     color: #222222;
+     transition: color 0.3s ease;
+
+ }
+
+ /* Description */
+
+ .Mobile-card .card-text {
+     color: #666666;
+     /* transition: color 0.3s ease; */
+     transition: all 0.3s ease-out;
+ }
+
+ /* Card Background Image on Hover */
+
+ .Mobile-card:hover {
+     /* background-image: url("Dev-ring%20pics/card5a.png"); */
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+ }
+
+ /* White Text on Hover */
+ /* .ppc-card:hover .card-title,
+.ppc-card:hover .card-text, */
+
+ .Mobile-card:hover .link1-btn {
+     color: #ffffff;
+ }
+
+ /* Read More Link */
+ .Mobile-card .link1-btn {
+     transition: color 0.3s ease;
+
+
+ }
+
+
+ /* =========================
+   OUR SERVICES - CARDS
+========================= */
+
+ .card {
+     height: 100%;
+     margin: 0 auto;
+     padding: 0;
+     border-radius: 12px;
+     overflow: hidden;
+     background-color: rgb(255 250 250);
+     transition: background-color 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     background-color: #ffffff;
+     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Card Body */
+ .card .card-body {
+     /* padding: 35px 25px; */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ /* Card Images */
+ .card .card-body img {
+     display: block;
+     width: 80%;
+     max-width: 160px;
+     height: auto;
+     object-fit: contain;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Heading */
+ .card .card-title {
+     width: 100%;
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     text-align: center;
+     overflow-wrap: break-word;
+     transition: color 0.3s ease;
+ }
+
+ .card:hover .card-title {
+     color: skyblue;
+     font-size: 25px;
+     font-weight: bolder;
+ }
+
+ /* Card Paragraph */
+ .card .card-text {
+     width: 100%;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 1.7;
+     text-align: center;
+     overflow-wrap: break-word;
+ }
+
+ /* Read More Button */
+ .card .link1-btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     margin: auto 0px 0px;
+     padding: 12px 22px;
+     background-color: rgb(255, 0, 24);
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: bold;
+     text-decoration: none;
+     border-radius: 7px;
+     transition: background-color 0.3s;
+ }
+
+ .card .link1-btn:hover {
+     background-color: #cc0014;
+     color: #ffffff;
+ }
+
+ /* Arrow Animation */
+ .card .arrow-icon {
+     display: inline-block;
+     font-size: 22px;
+     line-height: 1;
+     transition: transform 0.3s ease;
+ }
+
+ .card .link1-btn:hover .arrow-icon {
+     transform: translateX(4px);
+ }
+
+ /* Main Card */
+ .ppc-card {
+     position: relative;
+     overflow: hidden;
+     background-color: #ffffff;
+     background-image: none;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     border-radius: 15px;
+     transition: background 0.4s ease;
+     box-shadow: #222;
+     transition: UpperCase;
+     font-size: 30px;
+     display: inline-block;
+     transition: transform 0.4s ease;
+
+ }
+
+ /* smooth hover */
+ .ppc-card:hover {
+     transform: translateX(10px)
+ }
+
+ /* Card Content */
+ .ppc-card .card-body {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     padding: 30px 20px;
+ }
+
+ /* Logo Container */
+ .ppc-card .card-pics {
+     position: relative;
+     width: 115px;
+     height: 115px;
+     margin: 0 auto 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     isolation: isolate;
+ }
+
+ /* Orange Rotating Background Shape */
+ .ppc-card .card-pics::before {
+     content: "";
+     position: absolute;
+     z-index: -1;
+     inset: 0;
+
+     background: linear-gradient(135deg,
+             #ffc928,
+             #ff8b19,
+             #ff4b20);
+
+     border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+
+     transform: rotate(0deg);
+     transition: transform 0.6s ease;
+ }
+
+ /* Logo Image */
+ .ppc-card .card-logo {
+     position: relative;
+     z-index: 1;
+     width: 106px;
+     height: 80px;
+     object-fit: contain;
+     transition: transform 0.4s ease;
+ }
+
+ /* Rotate Orange Shape on Hover */
+ .ppc-card:hover .card-pics::before {
+     transform: rotate(45deg);
+ }
+
+
+ /* Title */
+ .ppc-card .card-title {
+     color: #222222;
+     transition: color 0.3s ease;
+
+ }
+
+ /* Description */
+ .ppc-card .card-text {
+     color: #666666;
+     /* transition: color 0.3s ease; */
+     transition: all 0.3s ease-out;
+ }
+
+ /* Card Background Image on Hover */
+ .ppc-card:hover {
+     /* background-image: url("Dev-ring%20pics/card5a.png"); */
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+ }
+
+ /* White Text on Hover */
+ /* .ppc-card:hover .card-title,
+.ppc-card:hover .card-text, */
+ .ppc-card:hover .link1-btn {
+     color: #ffffff;
+ }
+
+ /* Read More Link */
+ .ppc-card .link1-btn {
+     transition: color 0.3s ease;
+
+
+ }
+
+
+
+
+ /* =========================
+   CARD SMM - BROWN ANIMATION
+========================= */
+
+ .card {
+     height: 100%;
+     margin: 0 auto;
+     padding: 0;
+     border-radius: 12px;
+     overflow: hidden;
+     background-color: rgb(255 250 250);
+     transition: background-color 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     background-color: #ffffff;
+     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Card Body */
+ .card .card-body {
+     /* padding: 35px 25px; */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ /* Card Images */
+ .card .card-body img {
+     display: block;
+     width: 80%;
+     max-width: 160px;
+     height: auto;
+     object-fit: contain;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Heading */
+ .card .card-title {
+     width: 100%;
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     text-align: center;
+     overflow-wrap: break-word;
+     transition: color 0.3s ease;
+ }
+
+ .card:hover .card-title {
+     color: skyblue;
+     font-size: 25px;
+     font-weight: bolder;
+ }
+
+ /* Card Paragraph */
+ .card .card-text {
+     width: 100%;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 1.7;
+     text-align: center;
+     overflow-wrap: break-word;
+ }
+
+ /* Read More Button */
+ .card .link1-btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     margin: auto 0px 0px;
+     padding: 12px 22px;
+     background-color: rgb(255, 0, 24);
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: bold;
+     text-decoration: none;
+     border-radius: 7px;
+     transition: background-color 0.3s;
+ }
+
+ .card .link1-btn:hover {
+     background-color: #cc0014;
+     color: #ffffff;
+ }
+
+ /* Arrow Animation */
+ .card .arrow-icon {
+     display: inline-block;
+     font-size: 22px;
+     line-height: 1;
+     transition: transform 0.3s ease;
+ }
+
+ .card .link1-btn:hover .arrow-icon {
+     transform: translateX(4px);
+ }
+
+ /* Main Card */
+ .SMM-card {
+     position: relative;
+     overflow: hidden;
+     background-color: #ffffff;
+     background-image: none;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     border-radius: 15px;
+     transition: background 0.4s ease;
+     box-shadow: #222;
+     transition: UpperCase;
+     font-size: 30px;
+     display: inline-block;
+     transition: transform 0.4s ease;
+
+ }
+
+ /* smooth hover */
+ .SMM-card:hover {
+     transform: translateX(10px)
+ }
+
+ /* Card Content */
+ .SMM-card .card-body {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     padding: 30px 20px;
+ }
+
+ /* Logo Container */
+ .SMM-card .card-pics {
+     position: relative;
+     width: 115px;
+     height: 115px;
+     margin: 0 auto 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     isolation: isolate;
+ }
+
+ /* Orange Rotating Background Shape */
+ .SMM-card .card-pics::before {
+     content: "";
+     position: absolute;
+     z-index: -1;
+     inset: 0;
+     background: linear-gradient(135deg,
+             #e2d7d4 0%,
+             #cbbab5 35%,
+             #b39b95 70%,
+             #927872 100%);
+
+     border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+
+     transform: rotate(0deg);
+     transition: transform 0.6s ease;
+ }
+
+ /* Logo Image */
+ .SMM-card .card-logo {
+     position: relative;
+     z-index: 1;
+     width: 106px;
+     height: 80px;
+     object-fit: contain;
+     transition: transform 0.4s ease;
+ }
+
+ /* Rotate Orange Shape on Hover */
+ .SMM-card:hover .card-pics::before {
+     transform: rotate(45deg);
+ }
+
+
+ /* Title */
+ .SMM-card .card-title {
+     color: #222222;
+     transition: color 0.3s ease;
+
+ }
+
+ /* Description */
+ .SMM-card .card-text {
+     color: #666666;
+     /* transition: color 0.3s ease; */
+     transition: all 0.3s ease-out;
+ }
+
+ /* Card Background Image on Hover */
+ .SMM-card:hover {
+     /* background-image: url("Dev-ring%20pics/card5a.png"); */
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+ }
+
+ /* White Text on Hover */
+ /* .ppc-card:hover .card-title,
+.ppc-card:hover .card-text, */
+ .SMM-card:hover .link1-btn {
+     color: #ffffff;
+ }
+
+ /* Read More Link */
+ .SMM-card .link1-btn {
+     transition: color 0.3s ease;
+
+
+ }
+
+
+
+
+ /* =========================
+   CARD Email - BROWN ANIMATION
+========================= */
+
+ .card {
+     height: 100%;
+     margin: 0 auto;
+     padding: 0;
+     border-radius: 12px;
+     overflow: hidden;
+     background-color: rgb(255 250 250);
+     transition: background-color 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     background-color: #ffffff;
+     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Card Body */
+ .card .card-body {
+     /* padding: 35px 25px; */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ /* Card Images */
+ .card .card-body img {
+     display: block;
+     width: 80%;
+     max-width: 160px;
+     height: auto;
+     object-fit: contain;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Heading */
+ .card .card-title {
+     width: 100%;
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     text-align: center;
+     overflow-wrap: break-word;
+     transition: color 0.3s ease;
+ }
+
+ .card:hover .card-title {
+     color: skyblue;
+     font-size: 25px;
+     font-weight: bolder;
+ }
+
+ /* Card Paragraph */
+ .card .card-text {
+     width: 100%;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 1.7;
+     text-align: center;
+     overflow-wrap: break-word;
+ }
+
+ /* Read More Button */
+ .card .link1-btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 5px;
+     margin: auto 0px 0px;
+     padding: 12px 22px;
+     background-color: rgb(255, 0, 24);
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: bold;
+     text-decoration: none;
+     border-radius: 7px;
+     transition: background-color 0.3s;
+ }
+
+ .card .link1-btn:hover {
+     background-color: #cc0014;
+     color: #ffffff;
+ }
+
+ /* Arrow Animation */
+ .card .arrow-icon {
+     display: inline-block;
+     font-size: 22px;
+     line-height: 1;
+     transition: transform 0.3s ease;
+ }
+
+ .card .link1-btn:hover .arrow-icon {
+     transform: translateX(4px);
+ }
+
+ /* Main Card */
+ .Email-card {
+     position: relative;
+     overflow: hidden;
+     background-color: #ffffff;
+     background-image: none;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     border-radius: 15px;
+     transition: background 0.4s ease;
+     box-shadow: #222;
+     transition: UpperCase;
+     font-size: 30px;
+     display: inline-block;
+     transition: transform 0.4s ease;
+
+ }
+
+ /* smooth hover */
+ .Email-card:hover {
+     transform: translateX(10px)
+ }
+
+ /* Card Content */
+ .Email-card .card-body {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     padding: 30px 20px;
+ }
+
+ /* Logo Container */
+ .Email-card .card-pics {
+     position: relative;
+     width: 115px;
+     height: 115px;
+     margin: 0 auto 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     isolation: isolate;
+ }
+
+ /* Orange Rotating Background Shape */
+ .Email-card .card-pics::before {
+     content: "";
+     position: absolute;
+     z-index: -1;
+     inset: 0;
+
+
+     background: linear-gradient(135deg,
+             #1515d8 0%,
+             #6a00c8 35%,
+             #d00085 65%,
+             #ff0050 100%);
+     border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+
+     transform: rotate(0deg);
+     transition: transform 0.6s ease;
+ }
+
+ /* Logo Image */
+ .Email-card .card-logo {
+     position: relative;
+     z-index: 1;
+     width: 106px;
+     height: 80px;
+     object-fit: contain;
+     transition: transform 0.4s ease;
+ }
+
+ /* Rotate Orange Shape on Hover */
+ .Email-card:hover .card-pics::before {
+     transform: rotate(45deg);
+ }
+
+
+ /* Title */
+ .Email-card .card-title {
+     color: #222222;
+     transition: color 0.3s ease;
+
+ }
+
+ /* Description */
+ .Email-card .card-text {
+     color: #666666;
+     /* transition: color 0.3s ease; */
+     transition: all 0.3s ease-out;
+ }
+
+ /* Card Background Image on Hover */
+ .Email-card:hover {
+     /* background-image: url("Dev-ring%20pics/card5a.png"); */
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+ }
+
+ /* White Text on Hover */
+ /* .ppc-card:hover .card-title,
+.ppc-card:hover .card-text, */
+ .Email-card:hover .link1-btn {
+     color: #ffffff;
+ }
+
+ /* Read More Link */
+ .Email-card .link1-btn {
+     transition: color 0.3s ease;
+
+
+ }
+
+
+
+ /* =========================
+   CARD Social - BROWN ANIMATION
+========================= */
+
+ .card {
+     height: 100%;
+     margin: 0 auto;
+     padding: 0;
+     border-radius: 12px;
+     overflow: hidden;
+     background-color: rgb(255 250 250);
+     transition: background-color 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     background-color: #ffffff;
+     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Card Body */
+ .card .card-body {
+     /* padding: 35px 25px; */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+
+ /* Card Images */
+ .card .card-body img {
+     display: block;
+     width: 80%;
+     max-width: 160px;
+     height: auto;
+     object-fit: contain;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Heading */
+ .card .card-title {
+     width: 100%;
+     font-size: 27px;
+     font-weight: 700;
+     line-height: 1.4;
+     text-align: center;
+     overflow-wrap: break-word;
+     transition: color 0.3s ease;
+ }
+
+ .card:hover .card-title {
+     color: skyblue;
+     font-size: 25px;
+     font-weight: bolder;
+ }
+
+ /* Card Paragraph */
+ .card .card-text {
+     width: 100%;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 1.7;
+     text-align: center;
+     overflow-wrap: break-word;
+ }
+
+ /* Read More Button */
+ .card .link1-btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     margin: auto 0px 0px;
+     padding: 12px 22px;
+     background-color: rgb(255, 0, 24);
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: bold;
+     text-decoration: none;
+     border-radius: 7px;
+     transition: background-color 0.3s;
+ }
+
+ .card .link1-btn:hover {
+     background-color: #cc0014;
+     color: #ffffff;
+ }
+
+ /* Arrow Animation */
+ .card .arrow-icon {
+     display: inline-block;
+     font-size: 22px;
+     line-height: 1;
+     transition: transform 0.3s ease;
+ }
+
+ .card .link1-btn:hover .arrow-icon {
+     transform: translateX(4px);
+ }
+
+ /* Main Card */
+ .Social-card {
+     position: relative;
+     overflow: hidden;
+     background-color: #ffffff;
+     background-image: none;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     border-radius: 15px;
+     transition: background 0.4s ease;
+     box-shadow: #222;
+     transition: UpperCase;
+     font-size: 30px;
+     display: inline-block;
+     transition: transform 0.4s ease;
+
+ }
+
+ /* smooth hover */
+ .Social-card:hover {
+     transform: translateX(10px)
+ }
+
+ /* Card Content */
+ .Social-card .card-body {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     padding: 30px 20px;
+ }
+
+ /* Logo Container */
+ .Social-card .card-pics {
+     position: relative;
+     width: 115px;
+     height: 115px;
+     margin: 0 auto 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     isolation: isolate;
+ }
+
+ /* Orange Rotating Background Shape */
+ .Social-card .card-pics::before {
+     content: "";
+     position: absolute;
+     z-index: -1;
+     inset: 0;
+
+     background: linear-gradient(135deg,
+             #0800ff 0%,
+             #6500f5 30%,
+             #c900b8 65%,
+             #ff0050 100%);
+     border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+
+     transform: rotate(0deg);
+     transition: transform 0.6s ease;
+ }
+
+ /* Logo Image */
+ .Social-card .card-logo {
+     position: relative;
+     z-index: 1;
+     width: 106px;
+     height: 80px;
+     object-fit: contain;
+     transition: transform 0.4s ease;
+ }
+
+ /* Rotate Orange Shape on Hover */
+ .Social-card:hover .card-pics::before {
+     transform: rotate(45deg);
+ }
+
+
+ /* Title */
+ .Social-card .card-title {
+     color: #222222;
+     transition: color 0.3s ease;
+
+ }
+
+ /* Description */
+ .Social-card .card-text {
+     color: #666666;
+     /* transition: color 0.3s ease; */
+     transition: all 0.3s ease-out;
+ }
+
+ /* Card Background Image on Hover */
+ .Social-card:hover {
+     /* background-image: url("Dev-ring%20pics/card5a.png"); */
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+ }
+
+ /* White Text on Hover */
+ /* .ppc-card:hover .card-title,
+.ppc-card:hover .card-text, */
+ .Social-card:hover .link1-btn {
+     color: #ffffff;
+ }
+
+ /* Read More Link */
+ .Social-card .link1-btn {
+     transition: color 0.3s ease;
+
+
+ }
+/* =====================================
+   RESPONSIVE CARDS - DEV RING
+===================================== */
+
+@media (min-width: 1200px) {
+
+    .services-row > div {
+        width: 33.333333%;
+    }
+
+}
+
+/* TABLET - 768px to 1199px */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    /* 2 Cards in One Row */
+
+    .services-row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .services-row > div {
+        width: 50% !important;
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        padding: 10px;
+    }
+
+    /* Main Card */
+
+    .services-row .card,
+    .services-row .Search-card,
+    .services-row .Develop-card,
+    .services-row .commerce-card,
+    .services-row .Mobile-card,
+    .services-row .ppc-card,
+    .services-row .SMM-card,
+    .services-row .Email-card,
+    .services-row .Social-card {
+
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        display: block;
+        transform: none;
+    }
+
+    /* Card Body */
+
+    .services-row .card-body {
+
+        width: 100%;
+        min-height: 300px;
+        height: 100%;
+        margin: 0;
+        padding: 25px 15px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Card Image */
+
+    .services-row .card-pics {
+
+        width: 85px;
+        height: 85px;
+        margin: 0 auto 15px;
+    }
+
+    .services-row .card-logo {
+
+        width: 75px;
+        height: 65px;
+    }
+
+    /* Card Title */
+
+    .services-row .card-title {
+
+        font-size: 19px;
+        line-height: 1.4;
+    }
+
+    /* Card Description */
+
+    .services-row .card-text {
+
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .services-row .card-text br {
+        display: none;
+    }
+
+    /* Read More Button */
+
+    .services-row .link1-btn {
+
+        font-size: 13px;
+        padding: 9px 14px;
+        margin-top: auto;
+    }
+
+}
+
+/* MOBILE - 401px to 767px */
+
+@media (min-width: 401px) and (max-width: 767px) {
+
+    .services-row > div {
+
+        width: 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 10px;
+    }
+
+}
+
+/* SMALL MOBILE - 400px and below */
+
+@media (max-width: 400px) {
+
+    .services-row > div {
+
+        width: 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 8px;
+    }
+
+    .services-row .card-body {
+        padding: 24px 15px;
+    }
+
+    .services-row .card-title {
+        font-size: 20px;
+    }
+
+    .services-row .card-text {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================
+   DIGITAL MARKETING - DESKTOP
+========================= */
+
+.Digital-Marketing {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.Digital-Marketing h5 {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 6px 52px;
+    line-height: 1.5;
+}
+
+.Digital-Marketing h1 {
+    font-size: 40px;
+    font-weight: 700;
+    padding: 2px 44px;
+    line-height: 1.3;
+    overflow-wrap: break-word;
+}
+
+.Digital-Marketing p {
+    font-size: 20px;
+    font-weight: 400;
+    padding: 5px 36px;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+}
+
+/* Get More Info Button */
+
+.Digital-Marketing .website-button-left {
+    display: inline-block;
+    background-color: #ff0018;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 6px 34px;
+    border-radius: 5px;
+
+    /* Animation */
+    opacity: 0;
+    animation: buttonLeftToRight 1.2s ease-out 0.5s forwards;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Left to Right Animation */
+@keyframes buttonLeftToRight {
+    0% {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Hover Effect */
+.Digital-Marketing .website-button-left:hover {
+    background-color: #cc0014;
+    color: #fff;
+}
+
+
+/* Image Right to Left Animation */
+
+.card-image-right {
+    width: 100%;
+    height: auto;
+    opacity: 0;
+    transform: translateX(120px);
+    animation: imageRightToLeft 1.2s ease-out forwards;
+}
+
+/* Animation */
+@keyframes imageRightToLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(120px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Hover Effect */
+.card-image:hover {
+    transform: scale(1.04);
+}
+
+
+
+
+/* ==================================
+   LEFT IMAGE - LEFT TO RIGHT
+================================== */
+
+.website-image-left {
+    width: 100%;
+    height: auto;
+    opacity: 0;
+    animation: websiteImageLTR 1.2s ease-out forwards;
+}
+
+@keyframes websiteImageLTR {
+    0% {
+        opacity: 0;
+        transform: translateX(-120px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* ==================================
+   RIGHT TEXT - RIGHT TO LEFT
+================================== */
+
+.website-text-right {
+    opacity: 0;
+    animation: websiteTextRTL 1.2s ease-out forwards;
+}
+
+@keyframes websiteTextRTL {
+    0% {
+        opacity: 0;
+        transform: translateX(120px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* ==================================
+   BUTTON - RIGHT TO LEFT
+================================== */
+
+.website-button-left {
+    opacity: 0;
+    animation: websiteButtonRTL 1.2s ease-out 0.5s forwards;
+}
+
+@keyframes websiteButtonRTL {
+    0% {
+        opacity: 0;
+        transform: translateX(120px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =========================
+   TABLET - 768px to 1199px
+========================= */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .Digital-Marketing {
+        padding: 18px;
+    }
+
+    .Digital-Marketing h5 {
+        font-size: 18px;
+        padding: 6px 25px;
+    }
+
+    .Digital-Marketing h1 {
+        font-size: 34px;
+        padding: 2px 25px;
+    }
+
+    .Digital-Marketing p {
+        font-size: 18px;
+        padding: 5px 20px;
+        line-height: 1.6;
+    }
+
+    .Digital-Marketing .btn-get {
+        font-size: 18px;
+        padding: 10px 18px;
+        margin: 6px 20px;
+    }
+}
+
+
+/* =========================
+   MOBILE - Below 768px
+========================= */
+
+@media (max-width: 767px) {
+
+    .Digital-Marketing {
+        padding: 15px;
+    }
+
+    .Digital-Marketing h5 {
+        font-size: 17px;
+        padding: 5px 10px;
+        line-height: 1.5;
+    }
+
+    .Digital-Marketing h1 {
+        font-size: 30px;
+        padding: 5px 10px;
+        line-height: 1.3;
+    }
+
+    .Digital-Marketing p {
+        font-size: 16px;
+        padding: 5px 10px;
+        line-height: 1.7;
+    }
+
+    .Digital-Marketing .btn-get {
+        font-size: 16px;
+        padding: 10px 18px;
+        margin: 8px 10px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE - Below 400px
+========================= */
+
+@media (max-width: 400px) {
+
+    .Digital-Marketing {
+        padding: 10px;
+    }
+
+    .Digital-Marketing h5 {
+        font-size: 15px;
+        padding: 5px;
+    }
+
+    .Digital-Marketing h1 {
+        font-size: 25px;
+        padding: 5px;
+        line-height: 1.3;
+    }
+
+    .Digital-Marketing p {
+        font-size: 14px;
+        padding: 5px;
+        line-height: 1.6;
+    }
+
+    .Digital-Marketing .btn-get {
+        font-size: 14px;
+        padding: 9px 15px;
+        margin: 8px 5px;
+    }
+}
+
+
+ /* =========================
+   Some of Our Clients
+========================= */
+
+.clients h2 {
+
+    font-size: 35px;
+    font-weight: bold;
+    font-family:  Tahoma, sans-serif;
+     padding: 23px 131px;
+
+}
+
+
+.clients h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 5px;
+    background-color: #ff0018;
+    border-radius: 5px;
+     margin: 18px 0 0 0;
+
+}
+
+
+
+/* =========================
+   TABLET - 768px to 1199px
+========================= */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .clients h2 {
+        font-size: 32px;
+        padding: 20px 0;
+        text-align: center;
+    }
+}
+
+
+/* =========================
+   MOBILE - Below 768px
+========================= */
+
+@media (max-width: 767px) {
+
+    .clients {
+        padding: 15px 10px;
+        text-align: center;
+    }
+
+    .clients h2 {
+        font-size: 27px;
+        padding: 15px 0;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    .clients h2::after {
+        width: 55px;
+        height: 4px;
+        margin: 14px auto 0;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE - Below 400px
+========================= */
+
+@media (max-width: 400px) {
+
+    .clients {
+        padding: 10px 5px;
+    }
+
+    .clients h2 {
+        font-size: 23px;
+        padding: 12px 0;
+        text-align: center;
+    }
+
+    .clients h2::after {
+        width: 50px;
+        height: 4px;
+        margin: 12px auto 0;
+    }
+}
+
+
+
+/* =========================
+  Brand-Logo Section-1
+========================= */
+
+
+.brand-section {
+    width: 100%;
+    padding: 15px;
+}
+
+/* Logo Card */
+
+.Brand-simple-logo-1 {
+
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 250px;
+    border: 1px solid #eeeeee;
+    border-radius: 9px;
+    background-color: #ffffff;
+    margin: 0px 120px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Logo Image */
+
+.Brand-simple-logo-1img {
+    width: 90%;
+    max-width: 220px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effect */
+
+.Brand-simple-logo-1:hover {
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+    transform: translateY(-5px);
+}
+
+.Brand-simple-logo-1:hover img {
+    /* transform: scale(1.08); */
+}
+
+
+
+
+/* =========================
+   Brand-Logo-Hover
+========================= */
+
+.brand-section {
+    width: 100%;
+    padding: 15px;
+}
+
+/* Logo Card */
+.Brand-hover-logo-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 250px;
+    border: 1px solid #eeeeee;
+    border-radius: 9px;
+    background-color: #ffffff;
+    margin: 0px 120px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Logo Image - Default Black & White */
+.Brand-hover-logo-2 img {
+    width: 90%;
+    max-width: 220px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    filter: grayscale(100%);
+    transition: all 0.4s ease;
+}
+
+/* Card Hover */
+.Brand-hover-logo-2:hover {
+    box-shadow: 0 5px 18px rgba(35, 33, 33, 0.1);
+    transform: translateY(-5px);
+}
+
+/* Image Original Red Color on Hover */
+.Brand-hover-logo-2:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.08);
+}
+
+
+
+/* =========================
+   TABLET - 768px to 1199px
+========================= */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .Brand-simple-logo-1,
+    .Brand-hover-logo-2 {
+        height: 220px;
+        margin: 0;
+    }
+
+    .Brand-simple-logo-1 img,
+    .Brand-hover-logo-2 img {
+        max-width: 190px;
+        height: 140px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE - Below 768px
+========================= */
+
+@media (max-width: 767px) {
+
+    .brand-section {
+        padding: 12px;
+    }
+
+    .Brand-simple-logo-1,
+    .Brand-hover-logo-2 {
+        width: 100%;
+        height: 210px;
+        margin: 0 auto 15px;
+    }
+
+    .Brand-simple-logo-1 img,
+    .Brand-hover-logo-2 img {
+        width: 85%;
+        max-width: 180px;
+        height: 130px;
+    }
+
+}
+
+
+/* =========================
+   SMALL MOBILE - Below 400px
+========================= */
+
+@media (max-width: 400px) {
+
+    .brand-section {
+        padding: 8px;
+    }
+
+    .Brand-simple-logo-1,
+    .Brand-hover-logo-2 {
+        width: 100%;
+        height: 180px;
+        margin: 0 auto 12px;
+        border-radius: 8px;
+    }
+
+    .Brand-simple-logo-1 img,
+    .Brand-hover-logo-2 img {
+        width: 85%;
+        max-width: 155px;
+        height: 115px;
+    }
+
+}
+
+
+
+/* =========================
+   SEO Section
+========================= */
+
+.SEO-section {
+    position: relative;
+    width: 100%;
+    min-height: 560px;
+    padding: 100px 20px 130px;
+
+    background: linear-gradient(
+        120deg,
+        #3b60e8 0%,
+        #3159e9 45%,
+        #176eea 100%
+    );
+
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* =========================
+   SEO Heading
+========================= */
+
+.SEO {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.SEO h2 {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.SEO p {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =========================
+   SEO Content
+========================= */
+
+.seo-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 55px auto 0;
+    right: 145px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 3;
+}
+
+/* =========================
+   SEO Form
+========================= */
+
+.seo-form {
+    width: 85%;
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 123px;
+
+    align-items: center;
+    gap: 15px;
+}
+
+/* Input Box */
+
+.seo-input-box {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Input Design */
+
+.seo-input {
+    width: 100%;
+    height: 65px;
+
+    padding: 10px 30px;
+    margin: 0;
+
+    font-size: 18px;
+    color: #333333;
+
+    background: #ffffff;
+
+    border: none;
+    border-radius: 6px;
+    outline: none;
+
+    box-sizing: border-box;
+}
+
+.seo-input::placeholder {
+    color: #999999;
+    font-size: 18px;
+}
+
+.seo-input:focus {
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Subscribe Button
+========================= */
+
+.seo-button-box {
+    width: 100%;
+}
+
+.seo-btn {
+    width: 100%;
+    height: 65px;
+
+    background: linear-gradient(
+        135deg,
+        #ff0018,
+        #ff4148
+    );
+
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.seo-btn:hover {
+    background: #cc0014;
+}
+
+/* =========================
+   Rocket Image Right Side
+========================= */
+
+.seo-img1-box {
+    position: absolute;
+    right: -83px;
+    top: 50%;
+
+    transform: translateY(-50%);
+    margin: -16px -22%;
+
+    width: 24%;
+    z-index: 4;
+
+    animation: seoFloat 4s ease-in-out infinite;
+}
+
+/* Image Size */
+
+.seo-img1-box img {
+   
+    width: 42%;
+    height: auto;
+    display: block;
+    margin: -120px 5px;
+
+}
+
+/* Flow Image */
+.seo-img2-box {
+    position: absolute;
+    bottom: -204px;
+    right: -579px;
+    width: 58%;
+    height: 142px;
+    z-index: 20;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.seo-img2-box img {
+    width: 87%;
+    height: 92%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+/* Rocket Image Above Flow */
+.seo-img-box {
+    position: absolute;
+    right: 10%;
+    bottom: 100px;
+    z-index: 2;
+}
+
+@keyframes seoFloat {
+
+    0% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(-12px, -15px);
+    }
+
+    50% {
+        transform: translate(0, -25px);
+    }
+
+    75% {
+        transform: translate(12px, -10px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+
+}
+
+/* =========================
+   Tablet Responsive
+========================= */
+
+@media (max-width: 1199px) {
+
+    .SEO-section {
+        padding: 80px 20px 120px;
+    }
+
+    .seo-content {
+        max-width: 900px;
+    }
+
+    .seo-form {
+        width: 85%;
+        grid-template-columns: 1fr 1fr 110px;
+        gap: 12px;
+    }
+
+    .seo-img-box {
+        width: 160px;
+        right: -35px;
+    }
+
+    .seo-input {
+        height: 58px;
+        padding: 10px 18px;
+        font-size: 16px;
+    }
+
+    .seo-btn {
+        height: 58px;
+        font-size: 15px;
+    }
+}
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+@media (max-width: 767px) {
+
+    .SEO-section {
+        padding: 65px 15px 120px;
+        min-height: auto;
+    }
+
+    .SEO h2 {
+        font-size: 30px;
+    }
+
+    .SEO p {
+        font-size: 16px;
+    }
+
+    .seo-content {
+        flex-direction: column;
+        margin-top: 35px;
+    }
+
+    .seo-form {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .seo-input {
+        height: 55px;
+        padding: 10px 18px;
+    }
+
+    .seo-btn {
+        height: 55px;
+        font-size: 16px;
+    }
+
+    .seo-img-box {
+        position: relative;
+        top: auto;
+        right: auto;
+
+        transform: none;
+
+        width: 130px;
+        margin: 30px auto 0;
+    }
+}
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media (max-width: 400px) {
+
+    .SEO h2 {
+        font-size: 25px;
+    }
+
+    .SEO p {
+        font-size: 15px;
+    }
+
+    .seo-form {
+        gap: 12px;
+    }
+
+    .seo-input {
+        height: 50px;
+        font-size: 15px;
+        padding: 10px 15px;
+    }
+
+    .seo-input::placeholder {
+        font-size: 15px;
+    }
+
+    .seo-btn {
+        height: 50px;
+        font-size: 15px;
+    }
+
+    .seo-img-box {
+        width: 110px;
+    }
+}
+
+     
+
+/* ===============
+  Page banner
+=============== */
+.page-banner {
+    background: linear-gradient(115deg, #1266d7, #0749b9);
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.page-banner h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.breadcrumb-text {
+    font-size: 11px;
+    color: #e9e9ff;
+}
+
+.breadcrumb-text span {
+    color: #ed1207;
+    font-weight: 1000;
+}
+
+.span {
+    color: red;
+}
+
+
+/* Pricing sections */
+
+.pricing-section {
+    padding: 55px 0 0 !important;
+    margin-bottom: 0 !important;
+    background: #fffaf5;
+}
+
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 48px;
+    padding: 0 15px;
+}
+
+.section-heading h1 {
+   font-size: 40px;
+    font-weight: 700;
+    color: #393939;
+    margin: 51px;
+}
+
+.section-heading p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #777;
+      margin: -28px;
+}
+
+
+
+/* Tablet */
+@media (max-width: 991px) {
+    .section-heading h1 {
+        font-size: 34px;
+    }
+
+    .section-heading p {
+        font-size: 17px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .section-heading {
+        padding: 0 18px;
+        margin-bottom: 30px;
+    }
+
+    .section-heading h1 {
+        font-size: 27px;
+        line-height: 1.35;
+        margin: 20px 0 12px;
+    }
+
+    .section-heading p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 400px) {
+    .section-heading h1 {
+        font-size: 23px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin: -2px;
+    }
+}
+/* Pricing cards */
+.pricing-card {
+    background: #fff;
+    border: none;
+    border-radius: 4px;
+    height: 100%;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(42, 34, 120, 0.12);
+}
+
+/* Card colour after clicking */
+.pricing-card.active {
+    background-color: #0066ff;
+    color: white;
+}
+
+.pricing-card.active .pricing-header {
+    background: linear-gradient(125deg, #5144b6, #33269b);
+}
+
+.pricing-card.active .pricing-body {
+    background-color: #0066ff;
+}
+
+.pricing-card.active h3,
+.pricing-card.active .price,
+.pricing-card.active .price-period,
+.pricing-card.active .features li {
+    color: white;
+}
+
+.pricing-card.active .features li i {
+    color: white;
+}
+
+/* Pricing Header */
+.pricing-header {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 145px;
+    padding: 27px 15px 35px;
+    text-align: center;
+    color: white;
+
+    background: linear-gradient(125deg, #5144b6, #33269b);
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 91%,
+        82% 88%,
+        60% 86%,
+        40% 88%,
+        20% 94%,
+        0 100%
+    );
+}
+
+/* Red Gradient Overlay */
+.pricing-header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(125deg, #ff0018, #cc0014);
+
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+/* Smooth Hover */
+.pricing-card:hover .pricing-header::after {
+    opacity: 1;
+}
+
+
+.pricing-header::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 95px;
+    height: 95px;
+    border: 15px solid rgba(255, 255, 255, 0.045);
+    border-radius: 50%;
+    top: -35px;
+    right: -10px;
+}
+
+.pricing-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.price {
+   font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.price-period {
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* Pricing Body */
+/* Pricing Body */
+.pricing-body {
+    padding: 0 0 35px;
+}
+
+/* Features List */
+.features {
+    list-style: none;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+/* Every Feature Row */
+
+.features li {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    min-height: 55px;
+    padding: 12px 0 12px 25%;
+
+    gap: 12px;
+    margin: 0;
+
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #000;
+
+    border-bottom: 1px solid #f5f5f5;
+}
+
+/* Check Icon */
+.features li i {
+    width: 15px;
+    flex-shrink: 0;
+    color: #087bff;
+    font-size: 13px;
+}
+
+/* Feature Text */
+.features li span {
+    display: block;
+    white-space: nowrap;
+    text-align: left;
+}
+
+/* Last Row */
+.features li:last-child {
+    border-bottom: none;
+}
+
+/* Purchase Button */
+.purchase-btn {
+    display: block;
+    width: fit-content;
+    margin: 25px auto 0;
+
+    padding: 13px 25px;
+
+    background: #ff0018;
+    border: 1px solid #ff0018;
+    border-radius: 5px;
+
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+
+    transition: background 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Button Hover */
+.purchase-btn:hover {
+    background: #cc0014;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(255, 0, 24, 0.25);
+}
+
+/* View More Button */
+.View-More-btn {
+    display: block;
+    width: fit-content;
+    margin: 25px auto 0;
+    padding: 13px 25px;
+
+    background: #ff0018;
+    border: 1px solid #ff0018;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+/* Remove Link Underline */
+.View-More-btn a,
+.View-More-btn a:hover,
+.View-More-btn a:focus,
+.View-More-btn a:visited,
+.View-More-btn a:active {
+    color: #ffffff !important;
+    text-decoration: none !important;
+    text-decoration-line: none !important;
+    border-bottom: none !important;
+    outline: none;
+
+    font-size: 15px;
+    font-weight: 700;
+    /* text-transform: uppercase; */
+}
+
+/* Hover Effect */
+.View-More-btn:hover {
+    background: #cc0014;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(255, 0, 24, 0.25);
+}
+
+
+/* ----=======---------
+    Clients Talk
+---==============-===*/
+
+
+.Clients-Talk {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.Clients-Talk h2 {
+
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: 600;
+    margin: 17px;
+}
+
+
+/* =========================
+   Tablet Responsive
+   768px - 1199px
+========================= */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .View-More-btn {
+        margin-top: 22px;
+        padding: 12px 23px;
+    }
+
+    .Clients-Talk {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .Clients-Talk h2 {
+        font-size: 34px;
+        margin: 15px auto;
+        text-align: center;
+    }
+}
+
+
+/* =========================
+   Mobile Responsive
+   Below 768px
+========================= */
+
+@media (max-width: 767px) {
+
+    .View-More-btn {
+        margin: 20px auto 0;
+        padding: 11px 22px;
+    }
+
+    .View-More-btn a {
+        font-size: 14px;
+    }
+
+    .Clients-Talk {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 11px;
+        width: 100%;
+    }
+
+    .Clients-Talk h2 {
+        font-size: 28px;
+        margin: 12px auto;
+        text-align: center;
+        line-height: 1.3;
+    }
+}
+
+
+/* =========================
+   Small Mobile
+   Below 400px
+========================= */
+
+@media (max-width: 400px) {
+
+    .View-More-btn {
+        padding: 10px 20px;
+    }
+
+    .Clients-Talk h2 {
+        font-size: 24px;
+        margin: 10px auto;
+    }
+}
+               
+       /*- =========================
+           Testimonial Carousel
+       ========================= --*/
+
+.testimonial-box {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    max-width: 950px;
+    min-height: 450px;
+    margin: 0 auto;
+    padding: 30px 35px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+
+/* Background quotation image */
+
+.testimonial-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("Dev-ring pics/Clients.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    z-index: -1;
+   
+}
+
+/* Profile image */
+.testimonial-img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid rgb(232, 223, 223);
+    margin-bottom: 20px;
+    background-color: #555555;
+}
+
+/* Name */
+.testimonial-box h3 {
+    font-size: 27px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 30px;
+}
+
+/* Review paragraph */
+.testimonial-box p {
+    max-width: 850px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555555;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Bottom indicators */
+#testimonialCarousel .carousel-indicators {
+    bottom: 15px;
+    margin-bottom: 0;
+}
+
+#testimonialCarousel .carousel-indicators button {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background-color: #d7e5ed;
+    border: none;
+    opacity: 1;
+    margin: 0 4px;
+}
+
+#testimonialCarousel .carousel-indicators button.active {
+    background-color: red;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .testimonial-box {
+        min-height: 470px;
+        padding: 30px 25px 90px;
+    }
+
+    .testimonial-box p {
+        font-size: 17px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .testimonial-box {
+        min-height: 500px;
+        padding: 25px 18px 85px;
+    }
+
+    .testimonial-img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .testimonial-box h3 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .testimonial-box p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
+
+
+  /* =================================
+   GET YOUR SITE SECTION
+================================= */
+
+.Get-Your-Site {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    padding: 40px 0;
+    background-image: url("Dev-ring pics/Slide8.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+/* Main Content */
+
+.Get-Your-Site-content {
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+     padding: 109px 40px;
+   
+}
+
+/* Left Image */
+/* Left Side Image */
+.Get-Your-Site-left {
+    width: 48%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Image Animation */
+.Get-Your-Site-left img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+
+    animation: floatingImage 4s ease-in-out infinite;
+}
+
+/* Left Right Top Bottom Animation */
+
+@keyframes floatingImage {
+
+    0% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(12px, -12px);
+    }
+
+    50% {
+        transform: translate(0, -20px);
+    }
+
+    75% {
+        transform: translate(-12px, -8px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+
+}
+
+/* Right Content */
+
+.Get-Your-Site-right {
+    width: 52%;
+    padding-left: 30px;
+    color: #ffffff;
+}
+
+.Get-Your-Site-right h1 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 5px;
+}
+
+.Get-Your-Site-right p {
+    font-size: 38px;
+    font-weight: 300;
+    line-height: 1.4;
+    margin-bottom: 45px;
+}
+
+/* Button */
+
+.Get-Site-btn {
+    display: inline-block;
+    padding: 17px 27px;
+    background: #ff0018;
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    text-decoration: none;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.Get-Site-btn span {
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+.Get-Site-btn:hover {
+    background: #cc0014;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 0, 24, 0.3);
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+   768px - 1199px
+================================= */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .Get-Your-Site {
+        padding: 35px 0;
+    }
+
+    .Get-Your-Site-content {
+        padding: 0 25px;
+    }
+
+    .Get-Your-Site-left {
+        width: 45%;
+    }
+
+    .Get-Your-Site-right {
+        width: 55%;
+        padding-left: 20px;
+    }
+
+    .Get-Your-Site-right h1 {
+        font-size: 32px;
+    }
+
+    .Get-Your-Site-right p {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .Get-Site-btn {
+        padding: 14px 25px;
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+   Below 768px
+================================= */
+
+@media (max-width: 767px) {
+
+    .Get-Your-Site {
+        padding: 35px 15px;
+        background-position: center;
+    }
+
+    .Get-Your-Site-content {
+        flex-direction: column;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .Get-Your-Site-left {
+        width: 100%;
+    }
+
+    .Get-Your-Site-left img {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .Get-Your-Site-right {
+        width: 100%;
+        padding: 25px 5px 10px;
+    }
+
+    .Get-Your-Site-right h1 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .Get-Your-Site-right p {
+        font-size: 25px;
+        margin-bottom: 25px;
+    }
+
+    .Get-Site-btn {
+        padding: 13px 25px;
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
+   SMALL MOBILE
+   Below 400px
+================================= */
+
+@media (max-width: 400px) {
+
+    .Get-Your-Site-right h1 {
+        font-size: 24px;
+    }
+
+    .Get-Your-Site-right p {
+        font-size: 21px;
+    }
+
+    .Get-Your-Site-left img {
+        width: 100%;
+    }
+
+    .Get-Site-btn {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+}
+
+
+
+       /* =========================
+           Our Latest News
+           ========================= --*/
+
+           .Our-Latest {
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 30px;
+           }
+
+           .Our-Latest h1 {
+
+            font-weight: 700;
+            /* font-size: 30px; */
+           
+           }
+
+/* =================================
+   SEO NEWS SECTION
+================================= */
+
+.SEO-News-Section {
+    width: 100%;
+}
+
+
+/* =================================
+   MAIN CARD
+================================= */
+
+.SEO-News-Card {
+    width: 100%;
+    height: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+}
+
+.SEO-News-Card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =================================
+   CARD IMAGE
+================================= */
+/* SEO News Image */
+.SEO-News-Image {
+    width: 100%;
+    height: 310px;
+    position: relative;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+/* Image Normal State */
+.SEO-News-Image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+
+    transform: scale(1);
+    transition: transform 0.7s ease-in-out;
+}
+
+/* Smooth Image Hover Zoom */
+.SEO-News-Card:hover .SEO-News-Image img {
+    transform: scale(1.10);
+}
+
+/* =================================
+   SEO NEWS BADGE
+================================= */
+
+.SEO-News-Badge {
+      position: absolute;
+    top: 25px;
+    left: 26px;
+    padding: 9px 7px;
+    margin: 13px -1px;
+    background: #ffffff;
+    color: #222222;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 0 5px 5px 0;
+    overflow: hidden;
+    isolation: isolate;
+    transition: color 0.4s ease;
+}
+
+
+/* Purple Animation Layer */
+
+.SEO-News-Badge::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: #713df0;
+
+    z-index: -1;
+
+    transform: scaleX(0);
+    transform-origin: right;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* Badge Hover */
+
+.SEO-News-Card:hover .SEO-News-Badge {
+    color: #ffffff;
+}
+
+.SEO-News-Card:hover .SEO-News-Badge::before {
+    transform: scaleX(1);
+}
+
+/* =================================
+   MAIN SEO NEWS CARD
+================================= */
+
+.SEO-News-Card {
+    width: 100%;
+    height: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+
+    transition: all 0.3s ease;
+}
+/* 
+.SEO-News-Card:hover {
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+} */
+
+
+/* =================================
+   CARD BODY
+================================= */
+
+.SEO-News-Body {
+    width: 100%;
+
+    padding: 30px 40px 40px;
+
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   DATE AND AUTHOR
+================================= */
+
+.SEO-News-Info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    margin-bottom: 22px;
+
+    color: #888888;
+    font-size: 16px;
+}
+
+.SEO-News-Info span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Author Normal State */
+.SEO-News-Info span {
+    color: #888888;
+    transition: color 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+/* Author Hover */
+.SEO-News-Info span:hover {
+    color: #007bff;
+}
+
+/* User Icon Hover */
+.SEO-News-Info span i {
+    color: #713df0;
+    transition: color 0.4s ease-in-out;
+}
+
+.SEO-News-Info span:hover i {
+    color: #007bff;
+}
+
+/* =================================
+   CARD HEADING
+================================= */
+
+/* Heading Normal State */
+.SEO-News-Body h3 {
+    color: #222222;
+    transition: color 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+/* Heading Hover Effect */
+.SEO-News-Body h3:hover {
+    color: #57a3f3;
+}
+
+
+/* =================================
+   CARD DESCRIPTION
+================================= */
+
+.SEO-News-Body p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.9;
+
+    color: #666666;
+
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   READ MORE BUTTON
+================================= */
+
+.SEO-Read-More {
+    display: inline-block;
+
+    padding: 16px 30px;
+
+    background: #ff0018;
+    color: #ffffff;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    text-decoration: none;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.SEO-Read-More span {
+    margin-left: 8px;
+    font-size: 19px;
+}
+
+.SEO-Read-More:hover {
+    background: #cc0014;
+    color: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 12px rgba(255, 0, 24, 0.20);
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .SEO-News-Body {
+        padding: 25px 25px 35px;
+    }
+
+    .SEO-News-Body h3 {
+        font-size: 22px;
+    }
+
+    .SEO-News-Body p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .SEO-News-Info {
+        gap: 15px;
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 767px) {
+
+    .SEO-News-Body {
+        padding: 25px 25px 35px;
+    }
+
+    .SEO-News-Body h3 {
+        font-size: 23px;
+    }
+
+    .SEO-News-Body p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .SEO-News-Info {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .SEO-Read-More {
+        padding: 14px 25px;
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 400px) {
+
+    .SEO-News-Body {
+        padding: 20px 18px 30px;
+    }
+
+    .SEO-News-Body h3 {
+        font-size: 20px;
+    }
+
+    .SEO-News-Body p {
+        font-size: 15px;
+    }
+
+    .SEO-News-Info {
+        font-size: 12px;
+        gap: 12px;
+    }
+}
+
+
+
+/* =====================================
+   NEWSLETTER MAIN SECTION
+===================================== */
+
+.Newsletter-Section {
+
+    width: 100%;
+    min-height: 480px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background-image: url("Dev-ring pics/Slide4.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+
+/* =====================================
+   TOP img
+===================================== */
+
+.Newsletter-img img {
+
+    top: 30px;
+    margin: 20px;
+
+}
+
+/* =====================================
+   TOP WHITE WAVE
+===================================== */
+
+.Newsletter-Top-Wave {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 145px;
+
+    z-index: 2;
+}
+
+.Newsletter-Top-Wave svg {
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+}
+
+
+/* =====================================
+   NEWSLETTER CONTENT
+===================================== */
+
+.Newsletter-Content {
+
+    width: 100%;
+
+    position: relative;
+    z-index: 3;
+
+    padding: 100px 15px;
+
+}
+
+.Newsletter-Left {
+
+    width: 50%;
+
+    padding-left: 30px;
+
+}
+
+
+/* =====================================
+   HEADING
+===================================== */
+
+.Newsletter-Left h2 {
+
+    color: #ffffff;
+
+    font-size: 34px;
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+
+/* Red Small Line */
+
+.Newsletter-Line {
+
+    display: block;
+
+    width: 40px;
+    height: 5px;
+
+    background: #ff0018;
+
+    border-radius: 5px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   NEWSLETTER FORM
+===================================== */
+
+.Newsletter-Form {
+
+    display: flex;
+
+    width: 100%;
+    max-width: 400px;
+
+    height: 65px;
+
+}
+
+.Newsletter-Form input {
+
+    width: 70%;
+
+    padding: 12px 15px;
+
+    border: none;
+    outline: none;
+
+    background: #ffffff;
+
+    font-size: 16px;
+
+    border-radius: 5px 0 0 5px;
+
+}
+
+.Newsletter-Form button {
+
+    width: 30%;
+
+    border: none;
+
+    background: #ff0018;
+
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    border-radius: 0 5px 5px 0;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+
+}
+
+.Newsletter-Form button:hover {
+
+    background: #cc0014;
+
+}
+
+
+/* =====================================
+   BOTTOM WHITE WAVE
+===================================== */
+
+.Newsletter-Bottom-Wave {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100px;
+
+    z-index: 2;
+
+}
+
+.Newsletter-Bottom-Wave svg {
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .Newsletter-Section {
+        min-height: 420px;
+    }
+
+    .Newsletter-Left {
+        width: 65%;
+        padding-left: 20px;
+    }
+
+    .Newsletter-Left h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 767px) {
+
+    .Newsletter-Section {
+
+        min-height: 380px;
+
+        background-position: center;
+
+    }
+
+    .Newsletter-Top-Wave {
+        height: 75px;
+    }
+
+    .Newsletter-Bottom-Wave {
+        height: 65px;
+    }
+
+    .Newsletter-Content {
+
+        padding: 90px 20px;
+
+        text-align: center;
+
+    }
+
+    .Newsletter-Left {
+
+        width: 100%;
+
+        padding: 0;
+
+    }
+
+    .Newsletter-Left h2 {
+        font-size: 27px;
+    }
+
+    .Newsletter-Line {
+        margin: 0 auto 22px;
+    }
+
+    .Newsletter-Form {
+
+        max-width: 400px;
+
+        margin: 0 auto;
+
+        height: 55px;
+
+    }
+
+    .Newsletter-Form input {
+        font-size: 14px;
+    }
+
+    .Newsletter-Form button {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 400px) {
+
+    .Newsletter-Section {
+        min-height: 330px;
+    }
+
+    .Newsletter-Left h2 {
+        font-size: 23px;
+    }
+
+    .Newsletter-Form {
+        height: 48px;
+    }
+
+    .Newsletter-Form button {
+        font-size: 11px;
+    }
+
+}
+
+
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+html,
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+    overflow-x: clip !important;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   2. FOOTER MAIN WRAPPER
+========================================= */
+
+.footer-wrapper {
+
+    position: relative;
+    isolation: isolate;
+
+    width: 100vw;
+    max-width: 100vw;
+
+    left: 50%;
+    margin-left: -50vw;
+
+    margin-top: 0 !important;
+    margin-right: 0;
+    margin-bottom: 0 !important;
+
+    padding: 100px 0 85px;
+
+    overflow: hidden;
+
+    border: none;
+    border-radius: 0;
+
+    background-color: #0878f9;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 102, 255, 0.90),
+            rgba(0, 102, 255, 0.94)
+        ),
+        url("https://devring.uk/wp-content/uploads/2024/02/5.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #ffffff;
+
+}
+
+
+/* =========================================
+   3. FOOTER INNER CONTAINER
+========================================= */
+
+.footer-inner {
+
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1320px;
+
+    margin: 0 auto;
+
+    padding: 0 25px;
+
+}
+
+
+/* =========================================
+   4. TOP & BOTTOM WAVES
+========================================= */
+
+
+.footer-wave {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 75px;
+
+    display: block;
+    z-index: 1;
+
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* TOP WAVE */
+
+.footer-wave-top {
+    top: 0;
+}
+
+/* BOTTOM WAVE */
+
+.footer-wave-bottom {
+    bottom: 0;
+
+    border-radius: 0 0 50% 50%;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .footer-wave {
+        height: 60px;
+    }
+
+    .footer-wave-bottom {
+        border-radius: 0 0 50% 50%;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .footer-wave {
+        height: 50px;
+    }
+
+    .footer-wave-bottom {
+        border-radius: 0 0 45% 45%;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 575px) {
+
+    .footer-wave {
+        height: 40px;
+    }
+
+    .footer-wave-bottom {
+        border-radius: 0 0 40% 40%;
+    }
+
+}
+
+
+
+/* =========================================
+   SMALL MOBILE
+   MAX WIDTH 575px
+========================================= */
+
+@media (max-width: 575px) {
+
+    .footer-wave {
+        height: 40px;
+    }
+
+    .footer-wave-bottom {
+        border-radius: 0 0 35% 35%;
+    }
+
+}
+
+
+/* =========================================
+   5. NEWSLETTER SECTION
+========================================= */
+
+.newsletter-row {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 25px;
+
+    padding-bottom: 22px;
+    margin-bottom: 32px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+
+}
+
+.newsletter-row h2 {
+
+    color: #ffffff;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    margin: 0;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================
+   6. NEWSLETTER FORM
+========================================= */
+
+.newsletter-box-inline {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    width: 55%;
+    max-width: 650px;
+
+    margin: 0;
+
+}
+
+.newsletter-input {
+
+    flex: 1;
+
+    min-width: 0;
+
+    width: 100%;
+    height: 46px;
+
+    padding: 7px 14px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 5px;
+
+    background: #ffffff;
+
+    font-size: 14px;
+
+}
+
+.btn-subscribe {
+
+    height: 46px;
+
+    padding: 7px 20px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #ff0018;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+
+}
+
+.btn-subscribe:hover {
+    background: #cc0014;
+}
+
+
+/* =========================================
+   7. FOOTER COLUMNS
+========================================= */
+
+.footer-columns {
+
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+
+}
+
+.footer-col h3 {
+
+    color: #ffffff;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    margin-top: 0;
+    margin-bottom: 15px;
+
+}
+
+.footer-col .red-line {
+
+    width: 40px;
+    height: 5px;
+
+    background: #ff0018;
+
+    border-radius: 5px;
+
+    margin-bottom: 20px;
+
+}
+
+.footer-col p {
+
+    color: #ffffff;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 14px;
+
+    overflow-wrap: anywhere;
+
+}
+
+.footer-col p a {
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+
+}
+
+.footer-col p a:hover {
+    color: #d8eaff;
+}
+
+
+/* =========================================
+   8. FOOTER LINKS
+========================================= */
+
+.footer-links {
+
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+
+}
+
+.footer-links li {
+    padding: 6px 0;
+}
+
+.footer-links li a {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: all 0.3s ease;
+
+}
+
+.footer-links li a i {
+
+    margin-top: 4px;
+
+    font-size: 13px;
+
+}
+
+.footer-links li a:hover {
+
+    color: red;
+
+    padding-left: 5px;
+
+}
+
+
+/* =========================================
+   9. SOCIAL ICONS
+========================================= */
+
+.social-icons {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-top: 18px;
+
+}
+
+.social-icon {
+
+    width: 42px;
+    height: 42px;
+
+    min-width: 42px;
+    min-height: 42px;
+
+    flex: 0 0 42px;
+
+    aspect-ratio: 1 / 1;
+
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #ffffff;
+
+    border-radius: 50% !important;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    line-height: 1;
+
+    padding: 0;
+
+    transition: all 0.3s ease;
+
+}
+
+.social-icon:hover {
+
+    background: #ffffff;
+
+    color: #0878f9;
+
+}
+
+
+/* =========================================
+   10. COPYRIGHT SECTION
+========================================= */
+
+.footer-bottom {
+
+    position: relative;
+
+    width: 100vw;
+    max-width: 100vw;
+
+    left: 50%;
+
+    margin-left: -50vw;
+
+    margin-top: 0 !important;
+    margin-right: 0;
+    margin-bottom: -63px !important;
+
+    padding: 15px 10px;
+
+    border: none;
+
+    background: #e60000;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    font-size: 17px;
+
+    line-height: 1.5;
+
+}
+
+
+/* =========================================
+   11. REMOVE EXTRA ELEMENTOR SPACING
+========================================= */
+
+.elementor-location-footer,
+.elementor-location-footer .elementor-widget-html,
+.elementor-location-footer .elementor-widget-container {
+
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+
+}
+
+/* Keep copyright connected to footer */
+
+.footer-wrapper + .footer-bottom {
+
+    margin-top: 0 !important;
+
+}
+
+
+/* =========================================
+   12. TABLET RESPONSIVE
+========================================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .footer-wrapper {
+        padding: 90px 0 75px;
+    }
+
+    .footer-inner {
+        padding: 0 30px;
+    }
+
+    .newsletter-row h2 {
+        font-size: 23px;
+    }
+
+    .newsletter-box-inline {
+        width: 60%;
+    }
+
+    .footer-col h3 {
+        font-size: 18px;
+    }
+
+    .footer-col p,
+    .footer-links li a {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =========================================
+   13. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .footer-wrapper {
+        padding: 85px 0 75px;
+    }
+
+    .footer-inner {
+        padding: 0 20px;
+    }
+
+    .newsletter-row {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 18px;
+
+        padding-bottom: 20px;
+        margin-bottom: 28px;
+
+    }
+
+    .newsletter-row h2 {
+        font-size: 23px;
+        white-space: normal;
+    }
+
+    .newsletter-box-inline {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .newsletter-input {
+        height: 42px;
+        font-size: 13px;
+    }
+
+    .btn-subscribe {
+        height: 42px;
+        padding: 7px 13px;
+        font-size: 12px;
+    }
+
+    .footer-col h3 {
+        font-size: 17px;
+    }
+
+    .footer-col p,
+    .footer-links li a {
+        font-size: 13px;
+    }
+
+    .footer-wave {
+        height: 55px;
+    }
+
+}
+
+
+/* =========================================
+   14. SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .footer-inner {
+        padding: 0 15px;
+    }
+
+    .newsletter-row h2 {
+        font-size: 21px;
+    }
+
+    .newsletter-box-inline {
+        gap: 6px;
+    }
+
+    .newsletter-input {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+
+    .btn-subscribe {
+        padding: 7px 10px;
+        font-size: 11px;
+    }
+
+    .footer-col {
+        width: 100%;
+    }
+
+    .footer-col h3 {
+        font-size: 18px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+
+}
