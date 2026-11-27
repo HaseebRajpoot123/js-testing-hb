@@ -1,0 +1,1923 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Contact Bar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="Home.css">
+    
+
+</head>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const navbar = document.querySelector(".dev-navbar");
+
+        function handleNavbarScroll() {
+            if (window.scrollY > 50) {
+                navbar.classList.add("is-scrolled");
+            } else {
+                navbar.classList.remove("is-scrolled");
+            }
+        }
+
+        window.addEventListener("scroll", handleNavbarScroll);
+        handleNavbarScroll();
+    });
+</script>
+
+<body>
+
+    <!-- ===========
+     -----Top Contact Section-
+     ---===========--->
+
+<section class="top-bar">
+
+    <div class="container-fluid px-4">
+
+        <div class="top-bar-content">
+
+            <!-- Email Left Side -->
+            <div class="email-section">
+
+                <a href="mailto:info@devring.uk" class="email-link">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>info@devring.uk</span>
+
+                </a>
+
+            </div>
+
+            <!-- Social Icons Right Side -->
+            <div class="social-icons-top">
+
+                <a href="https://www.facebook.com/"
+                   target="_blank"
+                   aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank"
+                   aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<nav class="navbar navbar-expand-lg dev-navbar">
+
+    <!-- MOBILE SOCIAL BAR
+    <div class="mobile-social-bar">
+        <a href="#">f</a>
+        <a href="#">in</a>
+        <a href="#">◎</a>
+    </div> -->
+
+    <div class="container-fluid px-4">
+
+        <!-- LOGO -->
+        <a href="https://devring.uk/" class="navbar-brand logo">
+            <img src="Dev-ring pics/Deve-Ring-logo.png"
+                 alt="Dev Ring Logo">
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#devMenu"
+                aria-controls="devMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="dev-toggle-icon"></span>
+
+        </button>
+
+        <!-- NAVIGATION -->
+        <div class="collapse navbar-collapse" id="devMenu">
+
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">HOME</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">ABOUT</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">SERVICES</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">PRICING PLAN</a>
+                </li>
+
+                <!-- TECHNOLOGIES -->
+                <li class="nav-item tech-dropdown-item dropdown">
+
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown"
+                       aria-expanded="false">
+
+                        TECHNOLOGIES
+
+                    </a>
+
+                    <!-- MEGA MENU -->
+                    <div class="tech-mega-menu dropdown-menu">
+
+                        <!-- COLUMN 1 -->
+                        <div class="tech-column">
+
+                            <h3>Technologies For Website<br>Development</h3>
+
+                            <a href="#">React</a>
+                            <a href="#">WordPress</a>
+                            <a href="#">PHP Laravel</a>
+                            <a href="#">Mern Stack</a>
+                            <a href="#">Dot Net Mvc</a>
+
+                        </div>
+
+                        <!-- COLUMN 2 -->
+                        <div class="tech-column">
+
+                            <h3>Technologies For Mobile<br>App Development</h3>
+
+                            <a href="#">React Native</a>
+                            <a href="#">Flutter</a>
+
+                        </div>
+
+                        <!-- COLUMN 3 -->
+                        <div class="tech-column">
+
+                            <h3>Digital Marketing</h3>
+
+                            <a href="#">PPC Advertising</a>
+                            <a href="#">Social Media Marketing</a>
+                            <a href="#">Email Marketing</a>
+                            <a href="#">Social Media Advertising</a>
+                            <a href="#">Search Engine<br>Optimization</a>
+
+                        </div>
+
+                    </div>
+
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">BLOG</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">CONTACT</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+    <!--===========---------
+  -- Slider Categories ----
+  ---===========----! -->
+
+    <!-- Main Carousel -->
+
+    <div id="myCarousel" class="carousel slide " data-bs-ride="carousel" data-bs-interval="3000">
+
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="Dev-ring pics/Slide1.webp" class="d-block w-100" alt="Website Development">
+
+                <div class="slide-text">
+                    <h2>Website Development</h2>
+
+                    <p>
+                        Creating websites and web applications <br>
+                        using various technologies and frameworks.
+                    </p>
+
+                    <a href="about.html" class="link1-btn">READ MORE</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="Dev-ring pics/Slide2.webp" class="d-block w-100" alt="Search Engine Optimization">
+
+                <div class="slide-text">
+                    <h2>Search Engine Optimization <br>(SEO)</h2>
+
+                    <p>
+                        Get our SEO services to rank your website on the <br>
+                        first page of Google and other search engines <br>
+                        and increase organic (non-paid) traffic.
+                    </p>
+
+                    <a href="about.html" class="link1-btn">READ MORE</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="Dev-ring pics/Slide3.webp" class="d-block w-100" alt="E-Commerce Development">
+
+                <div class="slide-text">
+                    <h2>E-Commerce Development</h2>
+
+                    <p>
+                        Our dedicated team guarantees a seamless <br>
+                        and scalable e-commerce solution with user-friendly <br>
+                        interfaces and secure payment methods.
+                    </p>
+
+                    <a href="about.html" class="link1-btn">READ MORE</a>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+                <img src="Dev-ring pics/Slide4.webp" class="d-block w-100" alt="Mobile App Development">
+
+                <div class="slide-text">
+                    <h2>Mobile App Development</h2>
+
+                    <p>
+                        Whether you’re looking for a cross-platform solution, <br>
+                        a feature-rich iOS app or an Android app <br>
+                        We customize our services to match your specific needs.
+                    </p>
+
+                    <a href="about.html" class="link1-btn">READ MORE</a>
+                </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+                <img src="Dev-ring pics/Slide5.webp" class="d-block w-100" alt="Pay Per Click Advertising">
+
+                <div class="slide-text my-2">
+                    <h2>Pay-Per-Click (PPC) Advertising</h2>
+
+                    <p>
+                        Running paid advertising campaigns on search engines such as Google Ads 
+                        to drive targeted traffic to a website. 
+                        Enhance your company’s online presence and attract relevant customers with <br>
+                        Dev Ring’s professional Pay-Per-Click (PPC) advertising services.
+                    </p>
+
+                    <a href="about.html" class="link1-btn">READ MORE</a>
+                </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="carousel-item">
+                <img src="Dev-ring pics/Slide6.webp" class="d-block w-100" alt="Social Media Marketing">
+
+                <div class="slide-text my-5">
+                    <h2>Social Media Marketing (SMM)</h2>
+
+                    <p>
+                        Turn your brand into a social media sensation with the help <br>
+                        of Dev Ring’s cutting-edge Social Media Marketing services. <br>
+                        Managing and promoting a brand on social media <br>
+                        platforms like Facebook, Instagram, Twitter and LinkedIn <br>
+                        to increase brand awareness and engagement.
+                    </p>
+
+                    <a href="about.html" class="link1-btn">READ MORE</a>
+                </div>
+            </div>
+
+            <!-- Slide 7 -->
+            <div class="carousel-item">
+                <img src="Dev-ring pics/Slide7.webp" class="d-block w-100" alt="Email Marketing">
+
+                <div class="slide-text">
+                    <h2>Email Marketing</h2>
+
+                    <p>
+                        Designing and executing email campaigns to nurture leads, <br>
+                        communicate with customers, and promote products or services. <br>
+                        Our committed team provides strategic, data-driven solutions <br>
+                        with targeted automation to fit your specific needs.
+                    </p>
+
+                    <a href="about.html" class="link1-btn">READ MORE</a>
+                </div>
+            </div>
+
+            <!-- Slide 8 -->
+            <div class="carousel-item">
+                <img src="Dev-ring pics/Slide8.webp" class="d-block w-100" alt="Social Media Advertising">
+
+                <div class="slide-text">
+                    <h2>Social Media Advertising</h2>
+
+                    <p>
+                        Take advantage of Dev Ring’s professional <br>
+                        social media advertising services to increase <br>
+                        your brand’s exposure and interaction.
+                    </p>
+
+                    <a href="about.html" class="link1-btn">READ MORE</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Previous Button -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <!-- Next Button -->
+        <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+
+
+
+    <!--===========---------
+  
+  ---- Our Services ----
+  ---===========----! -->
+
+    <section class="container-fluid d-flex justify-content-center align-item-center Our-Service">
+
+        <div>
+
+            <h1>Our Services</h1>
+            <p>"Empowering businesses with tailored solutions for <br> enhanced efficiency and innovation. <br>
+                we bring your digital vision to life."</p>
+        </div>
+
+    </section>
+
+
+
+    <!--===========---------
+  
+  ---- Card Our-Services-1 ----
+  ---===========----! -->
+
+    <section class="container-fluid my-5">
+        <div>
+            <div class="row">
+
+
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+
+                    <!-- card-1 -->
+
+                    <div class="card Search-card col-12">
+                        <div class="card-body">
+
+                            <!-- Logo Background -->
+                            <div class="card-pics">
+                                <div class="card-logo">
+                                    <img src="Dev-ring pics/card1.png" alt=" Advertising Logo">
+                                </div>
+                            </div>
+
+                            <h3 class="card-title">
+                                Search Engine Optimization
+                            </h3>
+
+                            <p class="card-text">
+                                Get our SEO services to rank your website on the <br> first page of google and other
+                                search engines.
+                            </p>
+
+                            <a href="about.html" class="link1-btn"> READ MORE <span class="arrow-icon">→</span>
+
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+
+                    <!-- card-2 -->
+
+                    <div class="card Develop-card col-12">
+                        <div class="card-body">
+
+                            <!-- Logo Background -->
+                            <div class="card-pics">
+                                <div class="card-logo">
+                                    <img src="Dev-ring pics/card2.png" alt=" Advertising Logo">
+                                </div>
+                            </div>
+
+                            <h3 class="card-title">
+                                Website Development
+                            </h3>
+
+                            <p class="card-text">
+                                We are expert in developing Business or <br> Corporate Websites, E-commerce Stores,<br>
+                                Portfolio Websites, Educational Websites, Real <br> Estate Websites, Tourism Websites
+                                and Health <br> and Wellness Websites.
+                            </p>
+
+                            <a href="about.html" class="link1-btn"> READ MORE <span class="arrow-icon">→</span>
+
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+
+                    <!-- card-3 -->
+
+                    <div class="card commerce-card col-12">
+                        <div class="card-body">
+
+                            <!-- Logo Background -->
+                            <div class="card-pics">
+                                <div class="card-logo">
+                                    <img src="Dev-ring pics/card3.png" alt=" Advertising Logo">
+                                </div>
+                            </div>
+
+                            <h3 class="card-title">
+                                E-Commerce Store
+                            </h3>
+
+                            <p class="card-text">
+                                Our dedicated team guarantees a seamless and <br> scalable e-commerce solution with
+                                user-friendly <br> interfaces and secure payment methods.
+                            </p>
+
+                            <a href="about.html" class="link1-btn"> READ MORE <span class="arrow-icon">→</span>
+
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!--===========---------
+  
+  ---- Card Our-Services-2 ----
+  ---===========----! -->
+
+    <section class="container-fluid my-5">
+        <div>
+            <div class="row">
+
+
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+
+                    <!-- card-1 -->
+
+                    <div class="card Mobile-card col-12">
+                        <div class="card-body">
+
+                            <!-- Logo Background -->
+                            <div class="card-pics">
+                                <div class="card-logo">
+                                    <img src="Dev-ring pics/card4.png" alt=" Advertising Logo">
+                                </div>
+                            </div>
+
+                            <h3 class="card-title">
+                                Mobile App Development
+                            </h3>
+
+                            <p class="card-text">
+                                Whether you’re looking for a cross-platform <br> solution, a feature-rich iOS app, or an
+                                Android <br> app, We customize our services to match your <br>
+                                specific needs.
+                            </p>
+
+                            <a href="about.html" class="link1-btn"> READ MORE <span class="arrow-icon">→</span>
+
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+
+                    <!-- card-2 -->
+
+                    <div class="card ppc-card col-12">
+                        <div class="card-body">
+
+                            <!-- Logo Background -->
+                            <div class="card-pics">
+                                <div class="card-logo">
+                                    <img src="Dev-ring pics/card5.png" alt=" Advertising Logo">
+                                </div>
+                            </div>
+
+                            <h3 class="card-title">
+                                Pay-Per-Click (PPC) Advertising
+                            </h3>
+
+                            <p class="card-text">
+                                Enhance your company’s online presence
+                                and attract relevant customers with Dev
+                                Ring’s professional Pay-Per-Click (PPC)
+                                advertising services.
+                            </p>
+
+                            <a href="about.html" class="link1-btn"> READ MORE <span class="arrow-icon">→</span>
+
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+
+                    <!-- card-3 -->
+
+                    <div class="card SMM-card col-12">
+                        <div class="card-body">
+
+                            <!-- Logo Background -->
+                            <div class="card-pics">
+                                <div class="card-logo">
+                                    <img src="Dev-ring pics/card6.png" alt=" Advertising Logo">
+                                </div>
+                            </div>
+
+                            <h3 class="card-title">
+                                Social Media Marketing (SMM)
+                            </h3>
+
+                            <p class="card-text">
+                                Turn your brand into a social media sensation with the help of Dev Ring cutting-edge
+                                Social Media Marketing (SMM) services.
+                            </p>
+
+                            <a href="about.html" class="link1-btn"> READ MORE <span class="arrow-icon">→</span>
+
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!--===========---------
+  
+  ---- Card Our-Services-3 ----
+  ---===========----! -->
+
+    <section class="container-fluid my-5">
+        <div>
+            <div class="row">
+
+
+
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+
+                    <!-- card-1 -->
+
+                    <div class="card Social-card col-12">
+                        <div class="card-body">
+
+                            <!-- Logo Background -->
+                            <div class="card-pics">
+                                <div class="card-logo">
+                                    <img src="Dev-ring pics/card7.png" alt=" Advertising Logo">
+                                </div>
+                            </div>
+
+                            <h3 class="card-title">
+                                Email Marketing
+                            </h3>
+
+                            <p class="card-text">
+                                Strategic and data-driven email marketing solutions are guaranteed by our committed
+                                team, which includes targeted automation to fit your specific needs.
+                            </p>
+
+                            <a href="about.html" class="link1-btn"> READ MORE <span class="arrow-icon">→</span>
+
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+
+                    <!-- card-2 -->
+
+                    <div class="card Email-card col-12">
+                        <div class="card-body">
+
+                            <!-- Logo Background -->
+                            <div class="card-pics">
+                                <div class="card-logo">
+                                    <img src="Dev-ring pics/card8.png" alt=" Advertising Logo">
+                                </div>
+                            </div>
+
+                            <h3 class="card-title">
+                                Social Media Advertising
+                            </h3>
+
+                            <p class="card-text">
+                                Take advantage of Dev Ring professional social <br> media advertising services to
+                                increase your <br> brand’s exposure and interaction.
+                            </p>
+
+                            <a href="about.html" class="link1-btn"> READ MORE <span class="arrow-icon">→</span>
+
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!--===========---------
+  
+  ---- Digital-Marketing ----
+  ---===========----! -->
+
+
+                <section class="container-fluid my-5">
+
+
+                    <div class="card mb-3 horizontal-card">
+                        <div class="row g-0 align-items-center">
+
+                            <!-- Left Side: Text -->
+                            <div class="col-12 col-md-6">
+                                <div class="card-body1">
+                                    <div class="Digital-Marketing my-5">
+                                        <h5 class="boot text-danger">Boost Your Online Presence</h5>
+                                        <h1>What Do We Offer In Digital <br> Marketing ?</h1>
+
+                                        <p class="card-text1">
+                                            For startups and growing businesses, We offer Search Engine Optimization
+                                            <br> (SEO), Social Media Marketing, Pay Per Click (PPC), Email Marketing,
+                                            Search <br> Engine Marketing (SEM), Display Advertising, Video Marketing
+                                            etc. <br>
+                                            Contact us now for free consultation, our experts will guide you according
+                                            to <br> your requirements.
+                                        </p>
+
+
+                                        <a href="about.html" class="btn-get website-button-left">
+                                            Get More Info
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Right Side: Image -->
+                            <div class="col-12 col-md-6">
+                                <img src="Dev-ring pics/digital1.webp" class="img-fluid website-button-left"
+                                    alt="Web Development">
+                            </div>
+
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <!--===========---------
+  
+  ----Website- Development---
+  ---===========----! -->
+
+                <section class="container-fluid my-5">
+
+                    <div class="card mb-3 horizontal-card">
+                        <div class="row g-0 align-items-center">
+
+                            <!-- Left Side: Image -->
+                            <div class="col-12 col-md-6">
+                                <img src="Dev-ring pics/Website-Development1.webp" class="img-fluid website-image-left"
+                                    alt="Website Development">
+                            </div>
+
+                            <!-- Right Side: Text -->
+                            <div class="col-12 col-md-6">
+                                <div class="card-body1">
+                                    <div class="Digital-Marketing my-5">
+
+                                        <h5 class="boot text-danger website-text-right">
+                                            Get Stunning Websites From Dev Ring
+                                        </h5>
+
+                                        <h1 class="website-text-right">
+                                            What Do We Offer In Website <br> Development ?
+                                        </h1>
+
+                                        <p class="card-text1 website-text-right">
+                                            Whether you're looking for a stunning WordPress Website, a robust e-commerce
+                                            platform built on PHP Laravel/Shopify/WordPress/Wix/React, or a custom web
+                                            application developed with React PHP Laravel, we have the expertise to bring
+                                            your vision to life. With our dedication to quality, attention to detail,
+                                            and commitment to customer satisfaction, you can trust Dev Ring to deliver
+                                            exceptional results every time.
+                                        </p>
+
+                                        <a href="about.html" class="btn-get website-button-left">
+                                            Get More Info
+                                        </a>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <!--===========---------
+  
+       ---  Some of our clients---
+      ---===========----! -->
+
+                <section class="container-fluid my-2">
+
+                    <div class="clients">
+
+                        <h2>
+                            Some of our clients</h2>
+                    </div>
+                </section>
+
+
+                <!--===========---------
+  
+       ---  Brands-Logo-Section-1---
+      ---===========----! -->
+
+                <section class="container-fluid brand-section my-4">
+                    <div class="row d-flex  justify-content-start ">
+
+                        <div class="col-md-2">
+
+                            <!-- logo-AMD -->
+
+                            <div class="Brand-simple-logo-1">
+                                <a href="#">
+                                    <img src="Dev-ring pics/AMB-logo-1.webp" alt="AMB Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-PROFEXO-Hover -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/profexo-logo.webp" alt="PROFEXO Brand Logo"
+                                        class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-IBLE -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/IBLE-logo.webp" alt="PROFEXO Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-PETS -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/PETS-logo.webp" alt="PROFEXO Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <!-- logo-simple-LA ROSAA -->
+
+                            <div class="Brand-simple-logo-1">
+                                <a href="#">
+                                    <img src="Dev-ring pics/LA ROSAA.jpeg" alt="AMB Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <!--===========---------
+  
+       ---  Brands-Logo-Section-2---
+      ---===========----! -->
+
+                <section class="container-fluid brand-section my-4">
+                    <div class="row d-flex  justify-content-start ">
+
+                        <div class="col-md-2">
+
+                            <!-- logo-RACK-Hover -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/RACK-logo.webp" alt="RACK Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-KF-Hover -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/KF-logo.webp" alt="KF Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-UDORA -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/UDORA-logo.png" alt="UDORA Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-PROFEXO-HEATING-COOLING -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/Profexo-heating-cooling-logo.webp"
+                                        alt="Profexo-heating-cooling Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-HOPES -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/HOPES-logo.webp" alt="HOPES Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+
+
+                <!--===========---------
+  
+       ---  Brands-Logo-Section-3---
+      ---===========----! -->
+
+                <section class="container-fluid brand-section my-4">
+                    <div class="row d-flex  justify-content-start ">
+
+                        <div class="col-md-2">
+
+                            <!-- logo-F-Hover -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/F-logo.webp" alt="F Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-NPM-Hover -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/NPM-logo.webp" alt="NPM Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-PRIME -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/Prime-logo.webp" alt="PRIME Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-AMB -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/amb-logo.webp" alt="AMB Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <!-- logo-F -->
+
+                            <div class="Brand-hover-logo-2">
+                                <a href="#">
+                                    <img src="Dev-ring pics/F-logo.webp" alt="PROFEXO Brand Logo" class="img-fluid">
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+                
+ <!-- =========================
+     SEO Score Section
+========================= -->
+
+                <section class="SEO-section container-fluid">
+
+                    <!-- SEO Heading -->
+                    <div class="SEO">
+
+                        <h2>Check Website’s SEO Score</h2>
+
+                        <p>
+                            Enter your email address below and get free SEO report
+                            of <br> your website.
+                        </p>
+
+                    </div>
+
+                    <!-- SEO Content -->
+                    <div class="seo-content">
+
+                        <!-- SEO Input Form -->
+                        <div class="seo-form">
+
+                            <!-- Website URL -->
+                            <div class="seo-input-box">
+                                <input type="url" placeholder="Your Web URL..." class="seo-input">
+                            </div>
+
+                            <!-- Email Address -->
+                            <div class="seo-input-box">
+                                <input type="email" placeholder="Your E-mail Address..." class="seo-input">
+                            </div>
+
+                            <!-- Subscribe Button -->
+                            <div class="seo-button-box">
+                                <button type="submit" class="seo-btn">
+                                    SUBSCRIBE
+                                </button>
+                            </div>
+
+                        </div>
+
+                        <!-- Rocket Image Right Side -->
+                        <div class="seo-img1-box">
+                            <img src="Dev-ring pics/Rocket.png" alt="Rocket Image">
+                        </div>
+
+
+                        <!-- Rocket Image Right Side-flow -->
+                        <div class="seo-img2-box">
+                            <img src="Dev-ring pics/flow.webp" alt="flow Image">
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Pricing Plan For Digital Marketing -->
+
+                <section class="pricing-section" id="website-pricing">
+                    <div class="container">
+
+                        <div class="section-heading">
+                            <h1>Our Pricing Plan For Digital Marketing Services</h1>
+
+
+                            <p>Following is the pricing plan which is completely customizable br according to your
+                                requirements </p>
+
+                        </div>
+
+                        <!--  Website Development Pricing-Cards -->
+
+                        <section class="row g-4 justify-content-center align-items-start my-5">
+
+                            <!-- Basic Website -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="pricing-card">
+
+                                    <div class="pricing-header">
+                                        <h3>Basic Website</h3>
+                                        <div class="price">£ 150</div>
+                                        <div class="price-period">/ 15 Days Free Maintenance</div>
+                                    </div>
+
+                                    <div class="pricing-body">
+                                        <ul class="features">
+                                            <li><i class="fas fa-check"></i>5 Pages Website</li>
+                                            <li><i class="fas fa-check"></i>E-commerce Capabilities</li>
+                                            <li><i class="fas fa-check"></i>Essential Features</li>
+                                            <li><i class="fas fa-check"></i>Basic Contact</li>
+                                            <li><i class="fas fa-check"></i>Transfer 3 Templates</li>
+                                            <li><i class="fas fa-check"></i>Basic Security</li>
+                                            <li><i class="fas fa-check"></i>Responsive Design</li>
+                                        </ul>
+
+                                        <a href="#contact" class="purchase-btn">Purchase Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                            <!-- Standard Website -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="pricing-card">
+
+                                    <div class="pricing-header">
+                                        <h3>Standard Website</h3>
+                                        <div class="price">£ 250</div>
+                                        <div class="price-period">/ 15 Days Free Maintenance</div>
+                                    </div>
+
+                                    <div class="pricing-body">
+                                        <ul class="features">
+                                            <li><i class="fas fa-check"></i> 10 Pages Website</li>
+                                            <li><i class="fas fa-check"></i> E-commerce Capabilities</li>
+                                            <li><i class="fas fa-check"></i> Advanced Features</li>
+                                            <li><i class="fas fa-check"></i> High-Quality Multimedia</li>
+                                            <li><i class="fas fa-check"></i> Premium Template</li>
+                                            <li><i class="fas fa-check"></i> Improved Security</li>
+                                            <li><i class="fas fa-check"></i> Responsive Design</li>
+                                            <li><i class="fas fa-check"></i> Enhanced Customization</li>
+                                            <li><i class="fas fa-check"></i> WhatsApp Integration</li>
+                                        </ul>
+
+                                        <a href="#contact" class="purchase-btn">Purchase Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!--Premium Package -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="pricing-card">
+
+                                    <div class="pricing-header">
+                                        <h3>Premium Package</h3>
+                                        <div class="price">£ 350</div>
+                                        <div class="price-period">/ 15 Days Free Maintenance</div>
+                                    </div>
+
+                                    <div class="pricing-body">
+                                        <ul class="features">
+                                            <li><i class="fas fa-check"></i> 20 Pages Website</li>
+                                            <li><i class="fas fa-check"></i> E-commerce Capabilities</li>
+                                            <li><i class="fas fa-check"></i> Interactive Features</li>
+                                            <li><i class="fas fa-check"></i> High Quality Multimedia</li>
+                                            <li><i class="fas fa-check"></i> Premium Custom Design and Development</li>
+                                            <li><i class="fas fa-check"></i> Advanced Security</li>
+                                            <li><i class="fas fa-check"></i> Responsive Design</li>
+
+                                            <li><i class="fas fa-check"></i> Advance Features and Integration</li>
+                                            <li><i class="fas fa-check"></i> Expanded Pages and Sections</li>
+                                            <li><i class="fas fa-check"></i> Enhanced Customization</li>
+                                            <li><i class="fas fa-check"></i> Personalized User Experience</li>
+                                            <li><i class="fas fa-check"></i> WhatsApp Integration</li>
+                                        </ul>
+
+                                        <a href="#contact" class="purchase-btn">Purchase Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </section>
+
+
+
+
+                        <!-- Website Development Pricing -->
+
+                        <section class="pricing-section" id="website-pricing">
+                            <div class="container">
+
+                                <div class="section-heading">
+                                    <h1>Our Pricing Plan For Website Development Services</h1>
+
+
+                                    <p>Following is the pricing plan which is completely customisable <br>
+                                        according to your requirements </p>
+
+                                </div>
+
+                                <!--  Website Development Pricing-Cards -->
+
+                                <section class="row g-4 justify-content-center align-items-start my-5">
+
+                                    <!-- Basic Website -->
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="pricing-card">
+
+                                            <div class="pricing-header">
+                                                <h3>Basic Plan</h3>
+                                                <div class="price">£ 150</div>
+                                                <div class="price-period">/ Per Month</div>
+                                            </div>
+
+                                            <div class="pricing-body">
+                                                <ul class="features">
+                                                    <li><i class="fas fa-check"></i> Optimized Basic Social Media
+                                                        Profiles</li>
+                                                    <li><i class="fas fa-check"></i>Posting 5 Days A Week</li>
+                                                    <li><i class="fas fa-check"></i> Basic Engagement</li>
+                                                    <li><i class="fas fa-check"></i> Regular Posting</li>
+                                                    <li><i class="fas fa-check"></i> Graphical + Animated + Video Post
+                                                        Creation</li>
+                                                    <li><i class="fas fa-check"></i> Basic Reporting</li>
+
+                                                </ul>
+
+                                                <a href="#contact" class="purchase-btn">Purchase Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <!-- Standard Website -->
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="pricing-card">
+
+                                            <div class="pricing-header">
+                                                <h3>Standard Plan</h3>
+                                                <div class="price">£ 300</div>
+                                                <div class="price-per iod">/ Per Month</div>
+                                            </div>
+
+                                            <div class="pricing-body">
+                                                <ul class="features">
+                                                    <li><i class="fas fa-check"></i> Advanced Optimization of Multiple
+                                                        Social Media Profiles</li>
+                                                    <li><i class="fas fa-check"></i> Posting 5 Days A Week</li>
+                                                    <li><i class="fas fa-check"></i> Moderate Engagement</li>
+                                                    <li><i class="fas fa-check"></i> Regular Posting</li>
+                                                    <li><i class="fas fa-check"></i> Graphical + Animated + Video Post
+                                                        Creation</li>
+                                                    <li><i class="fas fa-check"></i> Detailed Reporting</li>
+                                                    <li><i class="fas fa-check"></i> 15 Blogs Per Month</li>
+                                                    <li><i class="fas fa-check"></i> On-page, Off-page and Technical SEO
+                                                    </li>
+                                                    <li><i class="fas fa-check"></i> Comprehensive Paid Advertising</li>
+                                                </ul>
+
+                                                <a href="#contact" class="purchase-btn">Purchase Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <!--Premium Package -->
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="pricing-card">
+
+                                            <div class="pricing-header">
+                                                <h3>Premium Package</h3>
+                                                <div class="price">£ 450</div>
+                                                <div class="price-period">/ Per Month</div>
+                                            </div>
+
+                                            <div class="pricing-body">
+                                                <ul class="features">
+                                                    <li><i class="fas fa-check"></i> Advanced Optimization</li>
+                                                    <li><i class="fas fa-check"></i> Daily Posting (60 Posts Per Month)
+                                                    </li>
+                                                    <li><i class="fas fa-check"></i> Active Engagement</li>
+                                                    <li><i class="fas fa-check"></i> Regular Posting</li>
+                                                    <li><i class="fas fa-check"></i> Graphical + Animated + Video Post
+                                                        Creation</li>
+                                                    <li><i class="fas fa-check"></i> Advance Reporting</li>
+                                                    <li><i class="fas fa-check"></i> 30 Blogs Per Month</li>
+                                                    <li><i class="fas fa-check"></i>On-page, Off-page and Technical SEO
+                                                    </li>
+                                                    <li><i class="fas fa-check"></i> Diverse Content Creation</li>
+                                                    <li><i class="fas fa-check"></i>Assigned Account Manager</li>
+                                                    <li><i class="fas fa-check"></i>Daily Website Maintenance</li>
+                                                    <li><i class="fas fa-check"></i>Technical Assistance</li>
+                                                    <li><i class="fas fa-check"></i>Comprehensive Paid Advertising</li>
+                                                </ul>
+
+                                                <a href="#contact" class="purchase-btn">Purchase Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </section>
+
+
+                                <!--View more packages btn -->
+
+                                <span class="View-More-btn">
+                                    <a href="#">
+                                        <span>View More Packages</span>
+                                    </a>
+
+                                </span>
+
+
+                                <!-- =========================
+             Clients Talk About Us
+        ========================= -->
+
+                                <div class="Clients-Talk">
+                                    <h2>Clients Talk About Us</h2>
+                                </div>
+
+
+
+                                <!-- =========================
+           Testimonial Carousel
+        ========================= -->
+
+
+                                <section class="container-fluid my-4">
+                                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                                        <div class="carousel-inner">
+
+                                            <!-- Ali -->
+                                            <div class="carousel-item active">
+                                                <div class="testimonial-box text-center">
+                                                    <img src="Dev-ring pics/Ali.webp" class="testimonial-img" alt="Ali">
+
+                                                    <h3>Ali</h3>
+
+                                                    <p>
+                                                        Our internet presence has been transfored with the help of <br>
+                                                        DevRing, an excellent partner. Oure website now ranks highly in
+                                                        search <br> engine results thanks to their SEO tactics, which
+                                                        have also increased <br> our online presence and generated a
+                                                        substantial amount
+                                                    </p>
+                                                </div>
+                                            </div>
+
+                                            <!-- Waqas -->
+                                            <div class="carousel-item">
+                                                <div class="testimonial-box text-center">
+                                                    <img src="Dev-ring pics/Waqas.webp" class="testimonial-img"
+                                                        alt="Waqas">
+
+                                                    <h3>Waqas</h3>
+
+                                                    <p>
+                                                        "Our of the best choice we ever made for the development of our
+                                                        <br> mobrle app we selecting DevRing. Throughout of the project,
+                                                        from <br> conception to deployment, their development team
+                                                        showed remarkable talent and expertise. The program they
+                                                        provided had a flawless
+                                                    </p>
+                                                </div>
+                                            </div>
+
+                                            <!-- Ayesha -->
+                                            <div class="carousel-item">
+                                                <div class="testimonial-box text-center">
+                                                    <img src="Dev-ring pics/Ayesha.webp" class="testimonial-img"
+                                                        alt="Ayesha">
+
+                                                    <h3>Ayesha</h3>
+
+                                                    <p>
+                                                        "Our brand's online presence has been much improved by DevRing's
+                                                        <br> social media marketing services. Our social media
+                                                        flollowing and <br> engagement rates have skyrocketed because to
+                                                        their strategic <br> approch and imaginative campaigns. The
+                                                        DevRing staff is proactive. responsive, and genuinely aware
+                                                    </p>
+                                                </div>
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Carousel Indicators -->
+                                        <div class="carousel-indicators">
+                                            <button type="button" data-bs-target="#testimonialCarousel"
+                                                data-bs-slide-to="0" class="active" aria-current="true"
+                                                aria-label="Slide 1"></button>
+
+                                            <button type="button" data-bs-target="#testimonialCarousel"
+                                                data-bs-slide-to="1" aria-label="Slide 2"></button>
+
+                                            <button type="button" data-bs-target="#testimonialCarousel"
+                                                data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                        </div>
+
+                                    </div>
+                                </section>
+
+
+
+        <!-- =========================
+           Get Your Site
+           ========================= -->
+
+                                <section class="Get-Your-Site container-fluid my-5">
+
+                                    <div class="Get-Your-Site-content">
+
+                                        <!-- Left Side Image -->
+                                        <div class="Get-Your-Site-left">
+                                            <img src="Dev-ring pics/Get Your Site.png" alt="Website Optimization">
+                                        </div>
+
+                                        <!-- Right Side Content -->
+                                        <div class="Get-Your-Site-right">
+
+                                            <h1>
+                                                Get Your Site Optimized &
+                                            </h1>
+
+                                            <p>
+                                                Converting Right Now
+                                            </p>
+
+                                            <a href="about.html" class="Get-Site-btn">
+                                                GET A FREE AUDIT <span>➜</span>
+                                            </a>
+
+                                        </div>
+
+                                    </div>
+
+                                </section>
+
+
+        <!-- =========================
+           Our Latest News
+           ========================= -->
+
+
+                                <section class="container-fluid my-5  Our-Latest">
+                                    <h1>Our Latest News</h1>
+                                </section>
+
+<!-- ==============================
+     SEO NEWS SECTION
+============================== -->
+
+                                <section class="SEO-News-Section container my-5">
+
+                                    <div class="row">
+
+                                        <!-- SEO News Card -->
+                                        <div class="col-12 col-md-6 col-lg-4 mb-4">
+
+                                            <div class="SEO-News-Card">
+
+                                                <!-- Card Image -->
+                                                <div class="SEO-News-Image">
+
+                                                    <img src="Dev-ring pics/SEO.png" alt="SEO News">
+
+                                                    <!-- SEO News Badge -->
+                                                    <span class="SEO-News-Badge">
+                                                        SEO News
+                                                    </span>
+
+                                                </div>
+
+                                                <!-- SEO News Card -->
+                                                <div class="SEO-News-Card">
+
+                                                    <!-- Card Body -->
+                                                    <div class="SEO-News-Body">
+
+                                                        <!-- Date and Author -->
+                                                        <div class="SEO-News-Info">
+
+                                                            <span>
+                                                                <i class="far fa-clock"></i>
+                                                                June 9, 2026
+                                                            </span>
+
+                                                          <span class="author-name">
+                                                         <i class="fas fa-user"></i>
+                                                          <a href="#" class="author-link"></a>
+                                                           by Mariyam Arsha
+                                                         </a>
+                                                       </span>
+
+                                                        </div>
+
+                                                        <!-- Heading -->
+                                                        <h3>
+                                                            Understanding Technical SEO: A Comprehensive Guide by Dev
+                                                            Ring
+                                                        </h3>
+
+                                                        <!-- Description -->
+                                                        <p>
+                                                            Understanding Technical SEO. A Comprehensive
+                                                            Guide by Dev Ring. Search Engine Optimization
+                                                            (SEO) is crucial for improving the visibility
+                                                            of your website...
+                                                        </p>
+
+                                                        <!-- Read More Button -->
+                                                        <a href="about.html" class="SEO-Read-More">
+                                                            READ MORE <span>➜</span>
+                                                        </a>
+
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+
+
+                                        <!--Mobile App Development Card -->
+
+                                        <div class="col-12 col-md-6 col-lg-4 mb-4">
+                                            <div class="SEO-News-Card">
+
+                                                <!-- Card Image -->
+                                                <div class="SEO-News-Image">
+
+                                                    <img src="Dev-ring pics/Mobile-App.png" alt="SEO News">
+
+                                                    <!-- SEO News Badge -->
+                                                    <span class="SEO-News-Badge">
+                                                        Mobile App Development
+                                                    </span>
+
+                                                </div>
+
+                                                <!-- SEO News Card -->
+                                                <div class="SEO-News-Card">
+
+                                                    <!-- Card Body -->
+                                                    <div class="SEO-News-Body">
+
+                                                        <!-- Date and Author -->
+                                                        <div class="SEO-News-Info">
+
+                                                            <span>
+                                                                <i class="far fa-clock"></i>
+                                                                June 9, 2026
+                                                            </span>
+
+                                                             <span class="author-name">
+                                                            <i class="fas fa-user"></i>
+                                                            <a href="#" class="author-link"></a>
+                                                              by Mariyam Arsha
+                                                              </a>
+                                                              </span>
+
+                                                        </div>
+
+                                                        <!-- Heading -->
+                                                        <h3>
+                                                            Securing Your Mobile App: Best Practices from Dev Ring
+                                                        </h3>
+
+                                                        <!-- Description -->
+                                                        <p>
+                                                            Securing Your Mobile App: Best Practices from Dev Ring
+                                                            Mobile apps have become an integral part of our daily...
+                                                        </p>
+
+                                                        <!-- Read More Button -->
+                                                        <a href="about.html" class="SEO-Read-More">
+                                                            READ MORE <span>➜</span>
+                                                        </a>
+
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+
+
+                                        <!-- Digital Marketing Card -->
+                                        <div class="col-12 col-md-6 col-lg-4 mb-4">
+
+                                            <div class="SEO-News-Card">
+
+                                                <!-- Card Image -->
+                                                <div class="SEO-News-Image">
+
+                                                    <img src="Dev-ring pics/DIGITAL-MARKETING.webp" alt="SEO News">
+
+                                                    <!-- SEO News Badge -->
+                                                     
+                                                    <span class="SEO-News-Badge">
+                                                        Digital Marketing
+                                                    </span>
+
+                                                </div>
+
+                                                <!-- SEO News Card -->
+                                                <div class="SEO-News-Card">
+
+                                                    <!-- Card Body -->
+                                                    <div class="SEO-News-Body">
+
+                                                        <!-- Date and Author -->
+                                                        <div class="SEO-News-Info">
+
+                                                            <span>
+                                                                <i class="far fa-clock"></i>
+                                                                June 9, 2026
+                                                            </span>
+
+                                                             <span class="author-name">
+                                                            <i class="fas fa-user"></i>
+                                                            <a href="#" class="author-link"></a>
+                                                              by Mariyam Arsha
+                                                              </a>
+                                                              </span>
+
+                                                        </div>
+
+                                                        <!-- Heading -->
+                                                        <h3>
+                                                            Using Analytics to Improve Your Digital Marketing Efforts:
+                                                            Dev Ring's Tips
+                                                        </h3>
+
+                                                        <!-- Description -->
+                                                        <p>
+                                                            Using Analytics to Improve Your Digital Marketing Efforts:
+                                                            Dev Ring's Tips In today's digital landscape, data is king.
+                                                            By...
+                                                        </p>
+
+                                                        <!-- Read More Button -->
+                                                        <a href="about.html" class="SEO-Read-More">
+                                                            READ MORE <span>➜</span>
+                                                        </a>
+
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                </section> 
+
+                                <hr>
+     
+
+<!-- ===============  =====----
+          FOOTER START
+        ---========== -->
+
+<footer class="footer-wrapper" id="contact">
+
+    <!-- Top Wave -->
+    <svg class="footer-wave footer-wave-top"
+         viewBox="0 0 1440 100"
+         preserveAspectRatio="none"
+         aria-hidden="true">
+
+        <path
+            d="M0,0 H1440 V25
+            C1200,80 1000,5 760,35
+            C500,75 260,90 0,25 Z"
+            fill="#fffaf5">
+        </path>
+
+    </svg>
+
+
+    <div class="footer-inner">
+
+        <!-- Newsletter -->
+        <div class="newsletter-row">
+
+            <h2>Newsletter SignUp!</h2>
+
+            <form class="newsletter-box-inline" id="newsletterForm">
+
+                <input
+                    type="email"
+                    name="email"
+                    class="newsletter-input"
+                    placeholder="Enter your email..."
+                    aria-label="Enter your email"
+                    required>
+
+                <button type="submit" class="btn-subscribe">
+                    SUBSCRIBE
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Footer Columns -->
+        <div class="row g-4 footer-columns">
+
+            <!-- Information -->
+            <div class="col-6 col-lg-3 footer-col">
+
+                <h3>Information</h3>
+                <div class="red-line"></div>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="https://devring.uk/">
+                            <i class="fa-solid fa-chevron-right"></i>
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://devring.uk/about/">
+                            <i class="fa-solid fa-chevron-right"></i>
+                            About Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">
+                            <i class="fa-solid fa-chevron-right"></i>
+                            Contact Us
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- Services -->
+            <div class="col-6 col-lg-3 footer-col">
+
+                <h3>Services</h3>
+                <div class="red-line"></div>
+
+                <ul class="footer-links">
+
+                    <li><a href="#seo"><i class="fa-solid fa-chevron-right"></i> SEO</a></li>
+
+                    <li><a href="#website-pricing"><i class="fa-solid fa-chevron-right"></i> Website Development</a></li>
+
+                    <li><a href="#website-pricing"><i class="fa-solid fa-chevron-right"></i> E-Commerce Store</a></li>
+
+                    <li><a href="#website-pricing"><i class="fa-solid fa-chevron-right"></i> Mobile App Development</a></li>
+
+                    <li><a href="#digital-marketing"><i class="fa-solid fa-chevron-right"></i> PPC Advertising</a></li>
+
+                    <li><a href="#digital-marketing"><i class="fa-solid fa-chevron-right"></i> Email Marketing</a></li>
+
+                    <li><a href="#digital-marketing"><i class="fa-solid fa-chevron-right"></i> Social Media Marketing</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- Office Address -->
+            <div class="col-6 col-lg-3 footer-col">
+
+                <h3>Office Address</h3>
+                <div class="red-line"></div>
+
+                <p>
+                    <i class="fa-solid fa-globe me-2"></i>
+                    58 Newland Drive, Scunthorpe,
+                    United Kingdom, DN15 7HP
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope me-2"></i>
+
+                    <a href="mailto:info@devring.uk">
+                        info@devring.uk
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- About Us -->
+            <div class="col-6 col-lg-3 footer-col">
+
+                <h3>About Us</h3>
+                <div class="red-line"></div>
+
+                <p>
+                    Empowering businesses with tailored solutions
+                    for enhanced efficiency and innovation, we bring
+                    your digital vision to life.
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="https://www.facebook.com/"
+                       class="social-icon"
+                       aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       class="social-icon"
+                       aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       class="social-icon"
+                       aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bottom Wave -->
+    <svg class="footer-wave footer-wave-bottom"
+         viewBox="0 0 1440 100"
+         preserveAspectRatio="none"
+         aria-hidden="true">
+
+        <path
+            d="M0,35
+            C200,0 350,85 600,75
+            C850,65 1000,0 1200,15
+            C1320,20 1380,35 1440,25
+            L1440,100 L0,100 Z"
+            fill="#fffaf5">
+        </path>
+
+    </svg>
+
+</footer>
+
+
+<!-- Copyright -->
+<div class="footer-bottom">
+    &copy; Copyright Dev Ring 2024.
+</div>
+
+
+<!-- ================= FOOTER END ================= -->
+
+           
+                                <!-- Bootstrap JavaScript Bundle -->
+                                <script
+                                    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+                                
+                                
+
+                                
+                                </script>
+
+
+
+
+</body>
+
+</html>
